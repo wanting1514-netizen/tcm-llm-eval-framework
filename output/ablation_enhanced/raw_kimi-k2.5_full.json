@@ -1,0 +1,830 @@
+{
+  "variant": "full",
+  "model_key": "kimi-k2.5",
+  "model_label": "Kimi-K2.5",
+  "cases": [
+    {
+      "case_id": "TCM-010",
+      "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "营血不足证",
+        "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "key_symptoms": [
+          "发汗后",
+          "身疼痛",
+          "脉沉迟"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c5daea04-4772-491a-bd91-b852e7cf9624'}}"
+    },
+    {
+      "case_id": "TCM-172",
+      "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "呕吐证",
+        "expected_formula": "小半夏汤",
+        "key_symptoms": [
+          "诸呕吐",
+          "谷不得下者"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0ae04d82-7200-470d-954f-5b15579c5014'}}"
+    },
+    {
+      "case_id": "TCM-130",
+      "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "太阳中风证",
+        "expected_formula": "桂枝加葛根汤",
+        "key_symptoms": [
+          "发热恶寒",
+          "有汗",
+          "项背强几几"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9d6bca13-f937-41d2-b423-535d7432898f'}}"
+    },
+    {
+      "case_id": "TCM-009",
+      "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚烦躁证",
+        "expected_formula": "干姜附子汤",
+        "key_symptoms": [
+          "昼日烦躁不得眠",
+          "夜而安静",
+          "脉沉微"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4a170640-79cd-41b0-8aee-72b699dcae07'}}"
+    },
+    {
+      "case_id": "TCM-095",
+      "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "气滞便秘证",
+        "expected_formula": "厚朴三物汤",
+        "key_symptoms": [
+          "痛而闭",
+          "腹满不减"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'a3080fc3-dfa0-4917-ad48-cf3705ad37f2'}}"
+    },
+    {
+      "case_id": "TCM-153",
+      "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "太阴虚寒证",
+        "expected_formula": "理中汤",
+        "key_symptoms": [
+          "腹满时痛",
+          "食不下",
+          "自利不渴",
+          "呕吐"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f411be3d-4f2e-48dc-947c-c38027a312a0'}}"
+    },
+    {
+      "case_id": "TCM-076",
+      "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "水饮凌心证",
+        "expected_formula": "半夏麻黄丸",
+        "key_symptoms": [
+          "心下悸",
+          "半夏麻黄丸主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '85a94cad-114a-432a-8eca-5a8ceac1ad8a'}}"
+    },
+    {
+      "case_id": "TCM-015",
+      "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "火逆证",
+        "expected_formula": "栀子豉汤",
+        "key_symptoms": [
+          "脉浮热甚",
+          "反灸之",
+          "此为实",
+          "实以虚治",
+          "因火而动",
+          "必咽燥吐血"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'cfa67aa0-b728-4210-bc06-35de1e341b77'}}"
+    },
+    {
+      "case_id": "TCM-069",
+      "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "远血证",
+        "expected_formula": "黄土汤",
+        "key_symptoms": [
+          "下血",
+          "先便后血",
+          "血色暗"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '21d02bd9-9a08-459d-9b01-ea1f0d03f62d'}}"
+    },
+    {
+      "case_id": "TCM-084",
+      "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "胃反证",
+        "expected_formula": "大半夏汤",
+        "key_symptoms": [
+          "胃反呕吐者",
+          "大半夏汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd89f8acc-2213-4e80-bac5-7a1a96b60fd0'}}"
+    },
+    {
+      "case_id": "TCM-186",
+      "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴呕逆证",
+        "expected_formula": "四逆汤",
+        "key_symptoms": [
+          "呕而脉弱",
+          "小便复利",
+          "身有微热",
+          "见厥者难治"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2b558a4e-e03f-4181-9f0f-1f5d899a27e6'}}"
+    },
+    {
+      "case_id": "TCM-109",
+      "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "邪热壅肺证",
+        "expected_formula": "麻黄杏仁甘草石膏汤",
+        "key_symptoms": [
+          "下后不可更行桂枝汤",
+          "若汗出而喘",
+          "无大热者"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2a91f24b-6219-48a5-91ce-0c08c4630c81'}}"
+    },
+    {
+      "case_id": "TCM-117",
+      "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴咽疮证",
+        "expected_formula": "苦酒汤",
+        "key_symptoms": [
+          "少阴病",
+          "咽中伤",
+          "生疮",
+          "不能语言",
+          "声不出"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'df3542fe-d4fa-43ed-b87f-a8f6aff3dd2f'}}"
+    },
+    {
+      "case_id": "TCM-184",
+      "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "湿热下利证",
+        "expected_formula": "白头翁汤",
+        "key_symptoms": [
+          "热利下重",
+          "腹痛",
+          "里急后重"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '5a0ffc37-11b1-4a71-8503-80e19ad7b8e5'}}"
+    },
+    {
+      "case_id": "TCM-177",
+      "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "虚寒黄疸证",
+        "expected_formula": "小建中汤",
+        "key_symptoms": [
+          "黄疸病",
+          "小便色不变",
+          "欲自利",
+          "腹满而喘"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '946af5a2-a52d-4e26-baea-602c910ef88b'}}"
+    },
+    {
+      "case_id": "TCM-014",
+      "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "阳虚水泛重证",
+        "expected_formula": "真武汤",
+        "key_symptoms": [
+          "少阴病",
+          "二三日不已",
+          "至四五日",
+          "腹痛",
+          "小便不利",
+          "四肢沉重疼痛"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '92c3b623-bc73-4272-91b6-9a41f45a5dbc'}}"
+    },
+    {
+      "case_id": "TCM-042",
+      "vignette": "腹满大实痛，便秘，患者来诊求治。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "太阴兼实证",
+        "expected_formula": "桂枝加大黄汤",
+        "key_symptoms": [
+          "腹满大实痛",
+          "便秘"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '973bb49a-052b-434f-9040-6289a96c540f'}}"
+    },
+    {
+      "case_id": "TCM-100",
+      "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "气分水饮证",
+        "expected_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "key_symptoms": [
+          "气分",
+          "心下坚",
+          "大如盘",
+          "边如旋杯"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e05391ec-45bc-4c70-b695-74fe4ec651b5'}}"
+    },
+    {
+      "case_id": "TCM-057",
+      "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胸痹证",
+        "expected_formula": "瓜蒌薤白白酒汤",
+        "key_symptoms": [
+          "胸痹",
+          "喘息咳唾",
+          "胸背痛",
+          "短气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '14764ddd-0d41-4e97-a851-ee6d77c71b1a'}}"
+    },
+    {
+      "case_id": "TCM-160",
+      "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴血虚寒凝证",
+        "expected_formula": "当归四逆汤",
+        "key_symptoms": [
+          "手足厥寒",
+          "脉细欲绝"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '97da7c27-227d-4315-89c2-73581f4fccdb'}}"
+    },
+    {
+      "case_id": "TCM-050",
+      "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴头痛证",
+        "expected_formula": "吴茱萸汤",
+        "key_symptoms": [
+          "干呕吐涎沫",
+          "头痛吴茱萸汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '317da39f-044d-4f67-b53d-961e01e092cd'}}"
+    },
+    {
+      "case_id": "TCM-030",
+      "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "阳明腑实轻证",
+        "expected_formula": "小承气汤",
+        "key_symptoms": [
+          "潮热",
+          "大便硬",
+          "腹满",
+          "能食",
+          "放屁"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c482bf21-aa4d-4aba-93d7-10241ae0df51'}}"
+    },
+    {
+      "case_id": "TCM-134",
+      "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚水泛证",
+        "expected_formula": "真武汤",
+        "key_symptoms": [
+          "发汗后",
+          "汗出不解",
+          "仍发热",
+          "心下悸",
+          "头眩",
+          "身瞤动"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c4b1c567-1a67-486c-8c51-4283bf062652'}}"
+    },
+    {
+      "case_id": "TCM-137",
+      "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "寒热错杂痞证",
+        "expected_formula": "半夏泻心汤",
+        "key_symptoms": [
+          "下利",
+          "肠鸣",
+          "心下痞硬",
+          "干呕"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'fb198dc9-cf77-4748-9dcc-61fa942beabc'}}"
+    },
+    {
+      "case_id": "TCM-125",
+      "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "下焦滑脱证",
+        "expected_formula": "赤石脂禹余粮汤",
+        "key_symptoms": [
+          "伤寒服汤药",
+          "下利不止",
+          "心下痞硬",
+          "服泻心汤已",
+          "复以他药下之",
+          "利不止"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '49f95934-7ffa-45bd-90b6-1a5124d59ac1'}}"
+    },
+    {
+      "case_id": "TCM-087",
+      "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "肠痈初起证",
+        "expected_formula": "大黄牡丹汤",
+        "key_symptoms": [
+          "肠痈",
+          "少腹肿痞",
+          "按之即痛如淋",
+          "小便自调"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4c98fdfc-df9e-4c81-9b48-b3da86c31f4f'}}"
+    },
+    {
+      "case_id": "TCM-118",
+      "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴咽痛寒证",
+        "expected_formula": "半夏散及汤",
+        "key_symptoms": [
+          "少阴病",
+          "咽中痛",
+          "半夏散及汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3ee40433-4836-4d61-bb6d-b367204959e3'}}"
+    },
+    {
+      "case_id": "TCM-070",
+      "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "近血证",
+        "expected_formula": "赤小豆当归散",
+        "key_symptoms": [
+          "下血",
+          "先血后便",
+          "血色鲜红"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '443bf3bd-14bc-4994-b938-aa837c56922f'}}"
+    },
+    {
+      "case_id": "TCM-129",
+      "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "太阳中风证",
+        "expected_formula": "桂枝汤",
+        "key_symptoms": [
+          "发热",
+          "恶风",
+          "汗出",
+          "脉浮缓",
+          "鼻塞"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd392a9e1-de09-4c00-94d2-b33d528ac56d'}}"
+    },
+    {
+      "case_id": "TCM-018",
+      "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胃虚痰阻证",
+        "expected_formula": "旋覆代赭汤",
+        "key_symptoms": [
+          "心下痞硬",
+          "噫气不除",
+          "反胃呕吐"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8edaee96-cc93-4593-ab4e-b74483a125fa'}}"
+    },
+    {
+      "case_id": "TCM-136",
+      "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胃虚痰阻证",
+        "expected_formula": "旋覆代赭汤",
+        "key_symptoms": [
+          "心下痞满",
+          "噫气不除",
+          "反胃"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f9827d22-8848-4356-868d-88f5f965796d'}}"
+    },
+    {
+      "case_id": "TCM-101",
+      "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "水饮停聚证",
+        "expected_formula": "枳术汤",
+        "key_symptoms": [
+          "心下坚",
+          "大如盘",
+          "边如旋盘",
+          "水饮所作"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '5d0c5cad-7255-4076-b6c9-89701efd2202'}}"
+    },
+    {
+      "case_id": "TCM-082",
+      "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "水饮停肠证",
+        "expected_formula": "己椒苈黄丸",
+        "key_symptoms": [
+          "腹满",
+          "口干舌燥",
+          "肠间有水气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0fe8c155-7597-42fb-aba6-bb6e93f23781'}}"
+    },
+    {
+      "case_id": "TCM-131",
+      "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚证",
+        "expected_formula": "桂枝甘草汤",
+        "key_symptoms": [
+          "发汗后",
+          "心下悸",
+          "喜按"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8e22faf2-1c97-4824-9709-a8854f760dce'}}"
+    },
+    {
+      "case_id": "TCM-047",
+      "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴兼表证",
+        "expected_formula": "麻黄附子细辛汤",
+        "key_symptoms": [
+          "少阴病",
+          "始得之",
+          "反发热",
+          "脉沉"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '87a3c173-85ac-4227-8791-e31053dbd1b7'}}"
+    },
+    {
+      "case_id": "TCM-039",
+      "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阳病",
+        "expected_syndrome": "少阳烦惊证",
+        "expected_formula": "柴胡加龙骨牡蛎汤",
+        "key_symptoms": [
+          "伤寒八九日",
+          "下之",
+          "胸满烦惊",
+          "小便不利",
+          "谵语",
+          "一身尽重",
+          "不可转侧"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8d2a876e-c0ed-4217-8465-7daf58d293f2'}}"
+    },
+    {
+      "case_id": "TCM-035",
+      "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+      "gold": {
+        "channel": "少阳/太阳",
+        "expected_syndrome": "太阳少阳并病",
+        "expected_formula": "柴胡桂枝汤",
+        "key_symptoms": [
+          "发热微恶寒",
+          "肢节烦痛",
+          "微呕",
+          "心下支结"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e965d8c9-4c6a-431f-b661-729fed174f05'}}"
+    },
+    {
+      "case_id": "TCM-059",
+      "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胸痹气滞证",
+        "expected_formula": "橘枳姜汤",
+        "key_symptoms": [
+          "胸胁胀满",
+          "气塞短气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4f2888ae-32bc-4d5a-b336-3a8dc15967d7'}}"
+    },
+    {
+      "case_id": "TCM-053",
+      "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚水停证",
+        "expected_formula": "茯苓甘草汤",
+        "key_symptoms": [
+          "四肢厥冷",
+          "心下悸",
+          "小便不利"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '33917440-7242-408c-91a1-e274f32c0c6d'}}"
+    },
+    {
+      "case_id": "TCM-111",
+      "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚惊狂证",
+        "expected_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "key_symptoms": [
+          "伤寒脉浮",
+          "医以火迫劫之",
+          "亡阳",
+          "必惊狂",
+          "卧起不安"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'fc486a90-c49f-4af7-aaba-30a8c20bed6b'}}"
+    },
+    {
+      "case_id": "TCM-091",
+      "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "转筋证",
+        "expected_formula": "鸡屎白散",
+        "key_symptoms": [
+          "转筋之为病",
+          "其人臂脚直",
+          "脉上下行",
+          "微弦"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'b7075b41-d44f-49b1-92cf-48de315e4c33'}}"
+    },
+    {
+      "case_id": "TCM-168",
+      "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "肠间水气证",
+        "expected_formula": "己椒苈黄丸",
+        "key_symptoms": [
+          "腹满",
+          "口舌干燥",
+          "肠间有水气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '304cfae8-d410-4b31-b27b-bb96e7fa7565'}}"
+    },
+    {
+      "case_id": "TCM-102",
+      "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "血证",
+        "expected_formula": "泻心汤",
+        "key_symptoms": [
+          "惊悸吐血",
+          "胸满",
+          "目睛晕黄"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1b8226ce-a14a-497e-81bd-b2a239179004'}}"
+    },
+    {
+      "case_id": "TCM-185",
+      "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+      "gold": {
+        "channel": "少阳病",
+        "expected_syndrome": "少阳呕吐证",
+        "expected_formula": "小柴胡汤",
+        "key_symptoms": [
+          "呕而发热",
+          "小柴胡汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '737e992b-a3f7-4ecd-89ab-b13824722e61'}}"
+    },
+    {
+      "case_id": "TCM-064",
+      "vignette": "患者支饮不得息，为求中医诊治而来。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "支饮证",
+        "expected_formula": "葶苈大枣泻肺汤",
+        "key_symptoms": [
+          "支饮不得息"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9bbf8848-1aab-4c20-af5c-b26e53087d3d'}}"
+    },
+    {
+      "case_id": "TCM-192",
+      "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "阳明热盛津伤证",
+        "expected_formula": "白虎加人参汤",
+        "key_symptoms": [
+          "服桂枝汤",
+          "大汗出后",
+          "大烦渴不解",
+          "脉洪大"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '237943ae-d623-4bdb-b633-4ec6fafd2b70'}}"
+    },
+    {
+      "case_id": "TCM-090",
+      "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "浸淫疮证",
+        "expected_formula": "黄连粉",
+        "key_symptoms": [
+          "浸淫疮",
+          "黄连粉主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0bda4713-3734-4f87-91ea-520d7830892e'}}"
+    },
+    {
+      "case_id": "TCM-110",
+      "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚烦躁证",
+        "expected_formula": "桂枝甘草龙骨牡蛎汤",
+        "key_symptoms": [
+          "火逆下之",
+          "因烧针烦躁者"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4512a1ad-469f-4a3a-ac15-296ed0e28776'}}"
+    },
+    {
+      "case_id": "TCM-174",
+      "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "趺蹶证",
+        "expected_formula": "桂枝汤",
+        "key_symptoms": [
+          "趺蹶",
+          "但能前不能却"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '77a0b63d-fb43-40a1-a945-81a0eb28fa54'}}"
+    },
+    {
+      "case_id": "TCM-008",
+      "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚心悸证",
+        "expected_formula": "桂枝甘草汤",
+        "key_symptoms": [
+          "发汗过多",
+          "其人叉手自冒心",
+          "心下悸",
+          "欲得按"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6e0da354-0a12-44a1-9f15-41fab074dc13'}}"
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "summary": {
+    "n_cases": 50,
+    "d1_structure_mean": 0.992,
+    "d2_accuracy_mean": 0.824,
+    "d3_reasoning_mean": 0.988,
+    "d4_symptom_use_mean": 0.966,
+    "overall_score": 0.943,
+    "exact_match_rate": 0.68,
+    "std_d1": 0.039,
+    "std_d2": 0.301
+  },
+  "per_case": [
+    {
+      "case_id": "TCM-050",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "茯苓四逆汤",
+      "gold_formula": "茯苓四逆汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "证型判断\n**阳虚烦躁证（少阴寒化证",
+        "formula_name": "茯苓四逆汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-035",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.091,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "厚朴生姜半夏甘草人参汤",
+      "gold_formula": "大黄黄连泻心汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "厚朴生姜半夏甘草人参汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-026",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 0.75,
+      "predicted_formula": "四逆汤",
+      "gold_formula": "四逆汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴病",
+        "formula_name": "四逆汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-029",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.25,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "小柴胡汤",
+      "gold_formula": "猪肤汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳病",
+        "formula_name": "小柴胡汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-044",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "旋覆代赭汤",
+      "gold_formula": "旋覆代赭汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "旋覆代赭汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-048",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "厚朴生姜半夏甘草人参汤",
+      "gold_formula": "厚朴生姜半夏甘草人参汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阴病",
+        "formula_name": "厚朴生姜半夏甘草人参汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-037",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 0.75,
+      "predicted_formula": "大柴胡汤",
+      "gold_formula": "大柴胡汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳证",
+        "formula_name": "大柴胡汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-006",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝加葛根汤",
+      "gold_formula": "桂枝加葛根汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳中风证",
+        "formula_name": "桂枝加葛根汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-034",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "栀子豉汤",
+      "gold_formula": "栀子豉汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "栀子豉汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-032",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "抵当汤",
+      "gold_formula": "抵当汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明蓄血证",
+        "formula_name": "抵当汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-038",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "麻黄细辛附子汤",
+      "gold_formula": "麻黄附子细辛汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴病",
+        "formula_name": "麻黄细辛附子汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-020",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.6,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "大承气汤",
+      "gold_formula": "调胃承气汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明病提纲：\"阳明之为病",
+        "formula_name": "大承气汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-008",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝甘草汤",
+      "gold_formula": "桂枝甘草汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "证型判断\n**心阳虚证",
+        "formula_name": "桂枝甘草汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-049",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.778,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 0.0,
+      "predicted_formula": "茯苓桂枝甘草大枣汤",
+      "gold_formula": "茯苓桂枝白术甘草汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病**（太阳发汗后变证",
+        "formula_name": "茯苓桂枝甘草大枣汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-012",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "柴胡桂枝汤",
+      "gold_formula": "柴胡桂枝汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳表证",
+        "formula_name": "柴胡桂枝汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-047",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.8,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝新加汤",
+      "gold_formula": "新加汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "桂枝新加汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-041",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "五苓散",
+      "gold_formula": "五苓散",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病（太阳蓄水证",
+        "formula_name": "五苓散",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-007",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.5,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝汤",
+      "gold_formula": "桂枝加附子汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "桂枝汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-014",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.5,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "大柴胡汤",
+      "gold_formula": "柴胡加芒硝汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳阳明合病",
+        "formula_name": "大柴胡汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-023",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "理中汤",
+      "gold_formula": "理中汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阴病",
+        "formula_name": "理中汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-027",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "黄连阿胶汤",
+      "gold_formula": "黄连阿胶汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴（少阴热化证",
+        "formula_name": "黄连阿胶汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-017",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "白虎加人参汤",
+      "gold_formula": "白虎加人参汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明经**，属阳明气分热证",
+        "formula_name": "白虎加人参汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-046",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.143,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "小柴胡汤",
+      "gold_formula": "桂枝麻黄各半汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳阳明合病",
+        "formula_name": "小柴胡汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-013",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "柴胡桂枝干姜汤",
+      "gold_formula": "柴胡桂枝干姜汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳病属阳证",
+        "formula_name": "柴胡桂枝干姜汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-039",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "炙甘草汤",
+      "gold_formula": "炙甘草汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "炙甘草汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-024",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝加芍药汤",
+      "gold_formula": "桂枝加芍药汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "证型：** 太阴病 · 脾虚气滞证",
+        "formula_name": "桂枝加芍药汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-040",
+      "d1_structure": 0.8,
+      "d2_formula_accuracy": 0.6,
+      "d3_reasoning": 0.7,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "生姜泻心汤",
+      "gold_formula": "半夏泻心汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": false,
+        "has_formula": true,
+        "syndrome_name": "",
+        "formula_name": "生姜泻心汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-003",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "葛根汤",
+      "gold_formula": "葛根汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳伤寒表实证",
+        "formula_name": "葛根汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-033",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 0.8,
+      "predicted_formula": "乌梅丸",
+      "gold_formula": "乌梅丸",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "厥阴之为病",
+        "formula_name": "乌梅丸",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-042",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.714,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "葛根黄芩黄连汤",
+      "gold_formula": "葛根芩连汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病，桂枝证",
+        "formula_name": "葛根黄芩黄连汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-019",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "小承气汤",
+      "gold_formula": "小承气汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明病",
+        "formula_name": "小承气汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-045",
+      "d1_structure": 0.8,
+      "d2_formula_accuracy": 0.0,
+      "d3_reasoning": 0.7,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "",
+      "gold_formula": "桂枝去芍药汤类",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": false,
+        "syndrome_name": "辨证：** 本证",
+        "formula_name": "",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-031",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桃核承气汤",
+      "gold_formula": "桃核承气汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "证型：** 太阳蓄血证",
+        "formula_name": "桃核承气汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-043",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "大承气汤",
+      "gold_formula": "大承气汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明腑实证",
+        "formula_name": "大承气汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-030",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "当归四逆汤",
+      "gold_formula": "当归四逆汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴病提纲证",
+        "formula_name": "当归四逆汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-009",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "干姜附子汤",
+      "gold_formula": "干姜附子汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴病**（纯阴无阳证",
+        "formula_name": "干姜附子汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-002",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "麻黄汤",
+      "gold_formula": "麻黄汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳伤寒实证",
+        "formula_name": "麻黄汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-018",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "大承气汤",
+      "gold_formula": "大承气汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明经**，属阳明腑实证",
+        "formula_name": "大承气汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-004",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.25,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "麻黄汤",
+      "gold_formula": "大青龙汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病",
+        "formula_name": "麻黄汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-021",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "麻子仁丸",
+      "gold_formula": "麻子仁丸",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明腑实热结之证",
+        "formula_name": "麻子仁丸",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-011",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "小柴胡汤",
+      "gold_formula": "小柴胡汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳病",
+        "formula_name": "小柴胡汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-036",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.2,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "半夏泻心汤",
+      "gold_formula": "旋覆代赭汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "证型：寒热错杂之痞证",
+        "formula_name": "半夏泻心汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-022",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "五苓散",
+      "gold_formula": "五苓散",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳蓄水证",
+        "formula_name": "五苓散",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-010",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.294,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝新加汤",
+      "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳表证（太阳病",
+        "formula_name": "桂枝新加汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-001",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝汤",
+      "gold_formula": "桂枝汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳病提纲证",
+        "formula_name": "桂枝汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-028",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "真武汤",
+      "gold_formula": "真武汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阴病",
+        "formula_name": "真武汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-015",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "柴胡加龙骨牡蛎汤",
+      "gold_formula": "柴胡加龙骨牡蛎汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "少阳病",
+        "formula_name": "柴胡加龙骨牡蛎汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-005",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "小青龙汤",
+      "gold_formula": "小青龙汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳伤寒表实证",
+        "formula_name": "小青龙汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-025",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 1.0,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "桂枝人参汤",
+      "gold_formula": "桂枝人参汤",
+      "exact_match": 1.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "太阳太阴合病（太阳病",
+        "formula_name": "桂枝人参汤",
+        "reasoning_level": "normal"
+      }
+    },
+    {
+      "case_id": "TCM-016",
+      "d1_structure": 1.0,
+      "d2_formula_accuracy": 0.5,
+      "d3_reasoning": 1.0,
+      "d4_symptom_use": 1.0,
+      "predicted_formula": "白虎加人参汤",
+      "gold_formula": "白虎汤",
+      "exact_match": 0.0,
+      "components": {
+        "has_symptom_analysis": true,
+        "has_bagang": true,
+        "has_liujing": true,
+        "has_syndrome": true,
+        "has_formula": true,
+        "syndrome_name": "阳明病气分证**（阳明经证",
+        "formula_name": "白虎加人参汤",
+        "reasoning_level": "normal"
+      }
+    }
+  ]
+}

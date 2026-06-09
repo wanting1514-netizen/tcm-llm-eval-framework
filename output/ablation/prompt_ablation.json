@@ -1,0 +1,206 @@
+[
+  {
+    "variant": "full",
+    "variant_desc": "Full structured prompt (baseline)",
+    "model_key": "deepseek-v4-flash",
+    "model_label": "DeepSeek-V4-Flash (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.992,
+      "d2_accuracy_mean": 0.463,
+      "d3_reasoning_mean": 0.886,
+      "d4_symptom_use_mean": 0.372,
+      "overall_score": 0.678,
+      "exact_match_rate": 0.32,
+      "std_d1": 0.039,
+      "std_d2": 0.409
+    }
+  },
+  {
+    "variant": "full",
+    "variant_desc": "Full structured prompt (baseline)",
+    "model_key": "glm-5.1",
+    "model_label": "GLM-5.1 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.852,
+      "d2_accuracy_mean": 0.305,
+      "d3_reasoning_mean": 0.83,
+      "d4_symptom_use_mean": 0.243,
+      "overall_score": 0.558,
+      "exact_match_rate": 0.2,
+      "std_d1": 0.346,
+      "std_d2": 0.388
+    }
+  },
+  {
+    "variant": "full",
+    "variant_desc": "Full structured prompt (baseline)",
+    "model_key": "kimi-k2.5",
+    "model_label": "Kimi-K2.5 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.968,
+      "d2_accuracy_mean": 0.327,
+      "d3_reasoning_mean": 0.872,
+      "d4_symptom_use_mean": 0.217,
+      "overall_score": 0.596,
+      "exact_match_rate": 0.18,
+      "std_d1": 0.146,
+      "std_d2": 0.337
+    }
+  },
+  {
+    "variant": "minimal",
+    "variant_desc": "Minimal prompt (no structure guidance)",
+    "model_key": "deepseek-v4-flash",
+    "model_label": "DeepSeek-V4-Flash (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.556,
+      "d2_accuracy_mean": 0.351,
+      "d3_reasoning_mean": 0.584,
+      "d4_symptom_use_mean": 0.285,
+      "overall_score": 0.444,
+      "exact_match_rate": 0.24,
+      "std_d1": 0.22,
+      "std_d2": 0.39
+    }
+  },
+  {
+    "variant": "minimal",
+    "variant_desc": "Minimal prompt (no structure guidance)",
+    "model_key": "glm-5.1",
+    "model_label": "GLM-5.1 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  },
+  {
+    "variant": "minimal",
+    "variant_desc": "Minimal prompt (no structure guidance)",
+    "model_key": "kimi-k2.5",
+    "model_label": "Kimi-K2.5 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  },
+  {
+    "variant": "no_structure",
+    "variant_desc": "Content instructions, no format requirement",
+    "model_key": "deepseek-v4-flash",
+    "model_label": "DeepSeek-V4-Flash (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.98,
+      "d2_accuracy_mean": 0.595,
+      "d3_reasoning_mean": 0.867,
+      "d4_symptom_use_mean": 0.515,
+      "overall_score": 0.739,
+      "exact_match_rate": 0.46,
+      "std_d1": 0.06,
+      "std_d2": 0.414
+    }
+  },
+  {
+    "variant": "no_structure",
+    "variant_desc": "Content instructions, no format requirement",
+    "model_key": "glm-5.1",
+    "model_label": "GLM-5.1 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  },
+  {
+    "variant": "no_structure",
+    "variant_desc": "Content instructions, no format requirement",
+    "model_key": "kimi-k2.5",
+    "model_label": "Kimi-K2.5 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  },
+  {
+    "variant": "with_fewshot",
+    "variant_desc": "Full prompt + few-shot example",
+    "model_key": "deepseek-v4-flash",
+    "model_label": "DeepSeek-V4-Flash (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.728,
+      "d2_accuracy_mean": 0.299,
+      "d3_reasoning_mean": 0.784,
+      "d4_symptom_use_mean": 0.234,
+      "overall_score": 0.511,
+      "exact_match_rate": 0.18,
+      "std_d1": 0.44,
+      "std_d2": 0.373
+    }
+  },
+  {
+    "variant": "with_fewshot",
+    "variant_desc": "Full prompt + few-shot example",
+    "model_key": "glm-5.1",
+    "model_label": "GLM-5.1 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  },
+  {
+    "variant": "with_fewshot",
+    "variant_desc": "Full prompt + few-shot example",
+    "model_key": "kimi-k2.5",
+    "model_label": "Kimi-K2.5 (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    }
+  }
+]

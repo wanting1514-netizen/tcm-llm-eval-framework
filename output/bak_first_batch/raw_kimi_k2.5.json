@@ -1,0 +1,352 @@
+[
+  {
+    "case_id": "TCM-050",
+    "question": "患者来诊，表现有汗下后阳虚、烦躁，里寒重。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'dd0bfc4b-8c12-4bf5-b672-f9d34dade8df'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-035",
+    "question": "一患者来诊，主诉：心下痞满，按之软，大便不调。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '767b3586-f29e-4e0b-80f7-2e9c30121e01'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-026",
+    "question": "患者，脉微细，但欲寐，四肢厥冷，腹泻清谷。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e604af3d-e09e-4e45-9b04-d209a7a6382b'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-029",
+    "question": "一患者来诊，主诉：咽喉疼痛，胸满心烦，腹泻。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '52b58ded-0f6a-4e36-b786-969ffd318ebf'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-044",
+    "question": "患者近日出现心下痞硬，噫气不除，反胃呕吐。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'c4bf233e-d6b0-44a4-8bf5-969519744bef'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-048",
+    "question": "患者来诊，表现有发汗后腹胀满，偏虚胀。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '479d8dcc-6c82-4715-9def-a5f3e2a0ba9e'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-037",
+    "question": "就诊患者自述往来寒热，胸胁部胀满不适，呕吐，心下急痛。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'eeebbacc-3c7d-449d-bf81-5212de09acf4'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-006",
+    "question": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'b8e561a5-de60-4d8c-9e60-09fb7e783c7c'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-034",
+    "question": "患者虚烦不得眠，心中懊憹，反复颠倒，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '80931451-5e4f-4725-a977-2f99552fde0e'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-032",
+    "question": "患者近日出现少腹硬满，小便自利，发狂，善忘，大便色黑。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '830f2b40-25b2-4cc4-9411-ecd8fd27f2e4'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-038",
+    "question": "一患者来诊，主诉：少阴病，始得之，反发热，脉沉。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '1ab51ed7-4454-4cab-8f42-140a082b9114'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-020",
+    "question": "患者蒸蒸发热，大便不通，心烦，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'ef6cd0fa-c5f8-4655-849c-1e78c87115ce'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-008",
+    "question": "患者近日出现发汗后，心下悸，喜按。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'd9ea77df-c695-48fe-8a6e-f847f220d6a3'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-049",
+    "question": "患者来诊，表现有中焦水饮、脐下悸、气上冲。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'f5331948-9c90-4745-97d5-ede5477638d3'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-012",
+    "question": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '3a1f0670-68f4-4f8b-8d0f-9beaf430690d'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-047",
+    "question": "患者来诊，表现有发汗后津血亏虚而身疼痛。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e049df65-3d72-413d-8083-a4936a8279be'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-041",
+    "question": "患者，小便不利，发热，口渴，脉浮。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '6a205e02-6779-4801-a3de-06e3f38b556d'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-007",
+    "question": "患者，汗漏不止，恶风，小便难，四肢微急。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'd6fd4013-8659-4f86-a01e-b16b85c0a7df'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-014",
+    "question": "就诊患者自述少阳证不解，胸胁满而呕，日晡所发潮热，微利。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'aa2f041f-83da-4ab3-8d9e-947bf1af05d4'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-023",
+    "question": "患者腹满时痛，食不下，自利不渴，呕吐，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'ae42d84f-b32c-4d01-a5cb-be3cc894ed99'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-027",
+    "question": "患者心中烦，不得卧，口干，舌红少苔，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'fa2b3268-1313-4ecf-8c73-cad980dca2c3'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-017",
+    "question": "患者，高热，大汗，大烦渴不解，舌苔干燥，脉洪大。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '996c264c-621f-4025-988a-78573df94f52'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-046",
+    "question": "患者来诊，表现有往来寒热但无恶心，皮下邪气未透。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '14b93a78-2738-4f17-a94a-ff3b5b021097'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-013",
+    "question": "患者，胸胁满微结，小便不利，渴而不呕，但头汗出。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '0a2c715a-8ced-4f52-b24c-1c8195625148'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-039",
+    "question": "就诊患者自述脉结代，心动悸。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e64b961f-b88c-4ce6-ae2d-e879da323ea8'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-024",
+    "question": "患者腹满时痛，食不下，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'd16a1a4b-b4c2-449a-a406-4eea2aec3f0a'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-040",
+    "question": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '3c1a18c9-abad-463b-815b-c3774dbc8255'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-003",
+    "question": "患者近日出现项背部僵硬不适几几，无汗出，恶风。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e0d0f5f9-2865-4256-9ab6-117b0b5e36c9'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-033",
+    "question": "患者，消渴，气上撞心，心中疼热，饥而不欲食，腹泻。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '1f888b18-a49e-4a7c-9f7e-8ba616b9b173'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-042",
+    "question": "患者，发热，腹泻，汗出，脉促。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'b84404bb-3904-4b75-b413-9396fadc11ec'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-019",
+    "question": "患者近日出现潮热，大便硬，腹满，能食，放屁。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '544ec357-51ba-404d-aedf-fe63c66d8a32'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-045",
+    "question": "患者来诊，表现有胸满、心脏负担，课程强调胸满去芍药。请辨证论治。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '90ddbed9-e14b-49fc-819f-0a37c7e4eeed'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-031",
+    "question": "就诊患者自述少腹急结或硬满，小便自利，其人如狂或善忘。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '912709c4-904b-49a0-80d6-8d0762d31d65'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-043",
+    "question": "患者，腹满胀痛，潮热，大便不通，手足汗出。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '3e4838ef-2ab7-4069-8d2e-5d9c48106d73'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-030",
+    "question": "就诊患者自述手足厥寒，脉细欲绝。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '9f0cf070-da5d-4dfe-9c35-bf7f5d183e5b'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-009",
+    "question": "就诊患者自述昼日烦躁不安不得眠，夜而安静，脉沉微。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '9ab85d6d-234a-4cd2-a1f7-a59ecdbf7382'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-002",
+    "question": "一患者来诊，主诉：发热，恶寒明显，无汗出，身痛腰痛，骨节疼痛，脉浮紧，气气喘。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'a43c134b-a420-4cfb-b8a0-8cf16a037f8a'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-018",
+    "question": "患者大便硬结，潮热谵语，腹满拒按，手足濈然汗出，脉沉实，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '7c73b135-f97b-4e5c-bf46-ee919c9c08b3'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-004",
+    "question": "患者发热恶寒明显，无汗出，烦躁不安，身痛，脉浮紧，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e43a8217-e1dd-413a-b1f9-1537d0e8ee2c'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-021",
+    "question": "患者近日出现大便干结如羊屎，小便数，不更衣十日无所苦。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'a2f2dd50-6fd0-4dd6-8a80-0083fa6437ad'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-011",
+    "question": "一患者来诊，主诉：往来寒热，胸胁部胀满不适，默默不欲饮食，心烦喜呕，口苦，咽干，目眩。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'eb8c16e7-4426-407e-98c6-2f4e47248710'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-036",
+    "question": "患者近日出现心下痞满，噫气不除，反胃。来诊时神清，精神可。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '430073fc-f3f7-4f4d-93d0-c07447cda12a'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-022",
+    "question": "患者，小便不利，口渴，发热，脉浮。前来就诊，要求中医药治疗。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '82a5b75f-f0b0-474f-971e-8270e54896d1'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-010",
+    "question": "就诊患者自述发汗后，身疼痛，脉沉迟。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'b58fd66e-fcf2-405a-89a3-8fbfcb7f529e'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-001",
+    "question": "就诊患者自述发热，恶风，汗出，脉浮缓，鼻塞。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '7fe83d99-0a27-4de2-8bc4-753842b03848'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-028",
+    "question": "患者小便不利，腹痛，四肢沉重疼痛，腹泻，为求中医诊治而来。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '44415c64-be74-482f-a15f-cec1a38d6f50'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-015",
+    "question": "就诊患者自述胸满烦惊，小便不利，谵语，一身尽重不可转侧。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': '614a6825-8b50-4ecd-8bbe-b768cc942e87'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-005",
+    "question": "就诊患者自述恶寒明显发热，无汗出，咳气喘，心下有水气，干呕。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'e66e5d02-8401-429e-929c-818700bac11b'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-025",
+    "question": "就诊患者自述腹泻不止，心下痞硬，表证未解。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'bb5c8bdd-6d64-420c-a3ba-d423489a1f2b'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  },
+  {
+    "case_id": "TCM-016",
+    "question": "一患者来诊，主诉：高热，大汗出，大烦渴，脉洪大。",
+    "output": "[ERROR] Error code: 400 - {'error': {'type': 'invalid_request_error', 'code': '400001', 'message': 'invalid temperature: only 1 is allowed for this model', 'source': 'client', 'request_id': 'ce6ba83f-dcfc-4a43-b377-5c9b57514554'}}",
+    "reasoning_content": "",
+    "model_used": "kimi-k2.5"
+  }
+]

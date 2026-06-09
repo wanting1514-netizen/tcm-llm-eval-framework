@@ -1,0 +1,5092 @@
+[
+  {
+    "temperature": 0.1,
+    "model_key": "qwen3.5-plus",
+    "model_label": "Qwen3.5-Plus (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    },
+    "scores": [
+      {
+        "case_id": "TCM-010",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加葛根汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "干姜附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "厚朴三物汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "理中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏麻黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "栀子豉汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄土汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄杏仁甘草石膏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "苦酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白头翁汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小建中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加大黄汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "瓜蒌薤白白酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "当归四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "吴茱萸汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小承气汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤石脂禹余粮汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大黄牡丹汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏散及汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤小豆当归散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "枳术汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄附子细辛汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡加龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "橘枳姜汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "茯苓甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "鸡屎白散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小柴胡汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "葶苈大枣泻肺汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白虎加人参汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄连粉",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      }
+    ]
+  },
+  {
+    "temperature": 0.3,
+    "model_key": "qwen3.5-plus",
+    "model_label": "Qwen3.5-Plus (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    },
+    "scores": [
+      {
+        "case_id": "TCM-010",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加葛根汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "干姜附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "厚朴三物汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "理中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏麻黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "栀子豉汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄土汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄杏仁甘草石膏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "苦酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白头翁汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小建中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加大黄汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "瓜蒌薤白白酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "当归四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "吴茱萸汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小承气汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤石脂禹余粮汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大黄牡丹汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏散及汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤小豆当归散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "枳术汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄附子细辛汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡加龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "橘枳姜汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "茯苓甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "鸡屎白散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小柴胡汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "葶苈大枣泻肺汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白虎加人参汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄连粉",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      }
+    ]
+  },
+  {
+    "temperature": 0.5,
+    "model_key": "qwen3.5-plus",
+    "model_label": "Qwen3.5-Plus (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    },
+    "scores": [
+      {
+        "case_id": "TCM-010",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加葛根汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "干姜附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "厚朴三物汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "理中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏麻黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "栀子豉汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄土汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄杏仁甘草石膏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "苦酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白头翁汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小建中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加大黄汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "瓜蒌薤白白酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "当归四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "吴茱萸汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小承气汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤石脂禹余粮汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大黄牡丹汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏散及汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤小豆当归散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "枳术汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄附子细辛汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡加龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "橘枳姜汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "茯苓甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "鸡屎白散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小柴胡汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "葶苈大枣泻肺汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白虎加人参汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄连粉",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      }
+    ]
+  },
+  {
+    "temperature": 0.7,
+    "model_key": "qwen3.5-plus",
+    "model_label": "Qwen3.5-Plus (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    },
+    "scores": [
+      {
+        "case_id": "TCM-010",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加葛根汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "干姜附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "厚朴三物汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "理中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏麻黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "栀子豉汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄土汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄杏仁甘草石膏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "苦酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白头翁汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小建中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加大黄汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "瓜蒌薤白白酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "当归四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "吴茱萸汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小承气汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤石脂禹余粮汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大黄牡丹汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏散及汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤小豆当归散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "枳术汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄附子细辛汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡加龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "橘枳姜汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "茯苓甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "鸡屎白散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小柴胡汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "葶苈大枣泻肺汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白虎加人参汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄连粉",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      }
+    ]
+  },
+  {
+    "temperature": 1.0,
+    "model_key": "qwen3.5-plus",
+    "model_label": "Qwen3.5-Plus (TokenHub)",
+    "summary": {
+      "n_cases": 50,
+      "d1_structure_mean": 0.0,
+      "d2_accuracy_mean": 0.0,
+      "d3_reasoning_mean": 0.5,
+      "d4_symptom_use_mean": 0.0,
+      "overall_score": 0.125,
+      "exact_match_rate": 0.0,
+      "std_d1": 0.0,
+      "std_d2": 0.0
+    },
+    "scores": [
+      {
+        "case_id": "TCM-010",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加葛根汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "干姜附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "厚朴三物汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "理中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏麻黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "栀子豉汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄土汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大半夏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄杏仁甘草石膏汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "苦酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白头翁汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小建中汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝加大黄汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "瓜蒌薤白白酒汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "当归四逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "吴茱萸汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小承气汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "真武汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤石脂禹余粮汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "大黄牡丹汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "半夏散及汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "赤小豆当归散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "旋覆代赭汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "枳术汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "麻黄附子细辛汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡加龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "柴胡桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "橘枳姜汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "茯苓甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "鸡屎白散",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "己椒苈黄丸",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "泻心汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "小柴胡汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "葶苈大枣泻肺汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "白虎加人参汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "黄连粉",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草龙骨牡蛎汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "d1_structure": 0.0,
+        "d2_formula_accuracy": 0.0,
+        "d3_reasoning": 0.5,
+        "d4_symptom_use": 0.0,
+        "predicted_formula": "",
+        "gold_formula": "桂枝甘草汤",
+        "exact_match": 0.0,
+        "components": {
+          "has_symptom_analysis": false,
+          "has_bagang": false,
+          "has_liujing": false,
+          "has_syndrome": false,
+          "has_formula": false,
+          "syndrome_name": "",
+          "formula_name": "",
+          "reasoning_level": "brief"
+        }
+      }
+    ]
+  }
+]

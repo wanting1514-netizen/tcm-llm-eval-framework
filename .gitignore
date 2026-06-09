@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Output data (large JSON files)
+output/raw_*.json
+output/scores_*.json
+output/*.json
+!output/data_status.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Config with API keys
+config.py
+
+# Paper generation artifacts
+paper/*.docx
+paper/*.pdf
+paper/figures/*.pdf
+paper/supplementary/*.pdf
+
+# Ollama models
+*.gguf
+Modelfile_*

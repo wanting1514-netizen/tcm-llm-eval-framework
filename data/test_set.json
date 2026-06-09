@@ -1,0 +1,726 @@
+[
+  {
+    "case_id": "TCM-013",
+    "vignette": "一患者来诊，主诉：胸胁满微结，小便不利，渴而不呕，但头汗出。",
+    "expected_syndrome": "少阳病兼水饮证",
+    "expected_formula": "柴胡桂枝干姜汤",
+    "key_symptoms": [
+      "胸胁满微结",
+      "小便不利",
+      "渴而不呕",
+      "但头汗出"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳病",
+    "raw_symptoms": "胸胁满微结，小便不利，渴而不呕，但头汗出"
+  },
+  {
+    "case_id": "TCM-015",
+    "vignette": "患者，胸满烦惊，小便不利，谵语，一身尽重不可转侧。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "少阳兼烦惊证",
+    "expected_formula": "柴胡加龙骨牡蛎汤",
+    "key_symptoms": [
+      "胸满烦惊",
+      "小便不利",
+      "谵语",
+      "一身尽重不可转侧"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳病",
+    "raw_symptoms": "胸满烦惊，小便不利，谵语，一身尽重不可转侧"
+  },
+  {
+    "case_id": "TCM-026",
+    "vignette": "患者近日出现脉微细，但欲寐，四肢厥冷，腹泻清谷。来诊时神清，精神可。",
+    "expected_syndrome": "少阴寒化证",
+    "expected_formula": "四逆汤",
+    "key_symptoms": [
+      "脉微细",
+      "但欲寐",
+      "四肢厥冷",
+      "下利清谷"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阴病",
+    "raw_symptoms": "脉微细，但欲寐，四肢厥冷，下利清谷"
+  },
+  {
+    "case_id": "TCM-014",
+    "vignette": "患者近日出现少阳证不解，胸胁满而呕，日晡所发潮热，微利。来诊时神清，精神可。",
+    "expected_syndrome": "少阳兼阳明证",
+    "expected_formula": "柴胡加芒硝汤",
+    "key_symptoms": [
+      "少阳证不解",
+      "胸胁满而呕",
+      "日晡所发潮热",
+      "微利"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳/阳明",
+    "raw_symptoms": "少阳证不解，胸胁满而呕，日晡所发潮热，微利"
+  },
+  {
+    "case_id": "TCM-012",
+    "vignette": "一患者来诊，主诉：发热微恶寒明显，肢节烦痛，微呕，心下支结。",
+    "expected_syndrome": "太阳少阳并病",
+    "expected_formula": "柴胡桂枝汤",
+    "key_symptoms": [
+      "发热微恶寒",
+      "肢节烦痛",
+      "微呕",
+      "心下支结"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳/太阳",
+    "raw_symptoms": "发热微恶寒，肢节烦痛，微呕，心下支结"
+  },
+  {
+    "case_id": "TCM-020",
+    "vignette": "患者，蒸蒸发热，大便不通，心烦。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "阳明燥热证",
+    "expected_formula": "调胃承气汤",
+    "key_symptoms": [
+      "蒸蒸发热",
+      "大便不通",
+      "心烦"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "蒸蒸发热，大便不通，心烦"
+  },
+  {
+    "case_id": "TCM-050",
+    "vignette": "患者来诊，表现有汗下后阳虚、烦躁，里寒重。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "茯苓四逆汤",
+    "key_symptoms": [
+      "汗下后阳虚、烦躁",
+      "里寒重"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-017",
+    "vignette": "就诊患者自述高热，大汗，大烦渴不解，舌苔干燥，脉洪大。",
+    "expected_syndrome": "阳明经热津伤证",
+    "expected_formula": "白虎加人参汤",
+    "key_symptoms": [
+      "高热",
+      "大汗",
+      "大烦渴不解",
+      "舌苔干燥",
+      "脉洪大"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "高热，大汗，大烦渴不解，舌苔干燥，脉洪大"
+  },
+  {
+    "case_id": "TCM-009",
+    "vignette": "就诊患者自述昼日烦躁不安不得眠，夜而安静，脉沉微。",
+    "expected_syndrome": "阳虚烦躁证",
+    "expected_formula": "干姜附子汤",
+    "key_symptoms": [
+      "昼日烦躁不得眠",
+      "夜而安静",
+      "脉沉微"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "昼日烦躁不得眠，夜而安静，脉沉微"
+  },
+  {
+    "case_id": "TCM-035",
+    "vignette": "患者，心下痞满，按之软，大便不调。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "热痞证",
+    "expected_formula": "大黄黄连泻心汤",
+    "key_symptoms": [
+      "心下痞满",
+      "按之软",
+      "大便不调"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "心下痞满，按之软，大便不调"
+  },
+  {
+    "case_id": "TCM-036",
+    "vignette": "一患者来诊，主诉：心下痞满，噫气不除，反胃。",
+    "expected_syndrome": "胃虚痰阻证",
+    "expected_formula": "旋覆代赭汤",
+    "key_symptoms": [
+      "心下痞满",
+      "噫气不除",
+      "反胃"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "心下痞满，噫气不除，反胃"
+  },
+  {
+    "case_id": "TCM-046",
+    "vignette": "患者来诊，表现有往来寒热但无恶心，皮下邪气未透。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "桂枝麻黄各半汤",
+    "key_symptoms": [
+      "往来寒热但无恶心",
+      "皮下邪气未透"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-029",
+    "vignette": "就诊患者自述咽喉疼痛，胸满心烦，腹泻。",
+    "expected_syndrome": "少阴咽痛证",
+    "expected_formula": "猪肤汤",
+    "key_symptoms": [
+      "咽痛",
+      "胸满心烦",
+      "下利"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阴病",
+    "raw_symptoms": "咽痛，胸满心烦，下利"
+  },
+  {
+    "case_id": "TCM-048",
+    "vignette": "患者来诊，表现有发汗后腹胀满，偏虚胀。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "厚朴生姜半夏甘草人参汤",
+    "key_symptoms": [
+      "发汗后腹胀满",
+      "偏虚胀"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-039",
+    "vignette": "患者近日出现脉结代，心动悸。来诊时神清，精神可。",
+    "expected_syndrome": "心阴阳两虚证",
+    "expected_formula": "炙甘草汤",
+    "key_symptoms": [
+      "脉结代",
+      "心动悸"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "脉结代，心动悸"
+  },
+  {
+    "case_id": "TCM-001",
+    "vignette": "一患者来诊，主诉：发热，恶风，汗出，脉浮缓，鼻塞。",
+    "expected_syndrome": "太阳中风证",
+    "expected_formula": "桂枝汤",
+    "key_symptoms": [
+      "发热",
+      "恶风",
+      "汗出",
+      "脉浮缓",
+      "鼻塞"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发热，恶风，汗出，脉浮缓，鼻塞"
+  },
+  {
+    "case_id": "TCM-023",
+    "vignette": "患者腹满时痛，食不下，自利不渴，呕吐，为求中医诊治而来。",
+    "expected_syndrome": "太阴虚寒证",
+    "expected_formula": "理中汤",
+    "key_symptoms": [
+      "腹满时痛",
+      "食不下",
+      "自利不渴",
+      "呕吐"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阴病",
+    "raw_symptoms": "腹满时痛，食不下，自利不渴，呕吐"
+  },
+  {
+    "case_id": "TCM-042",
+    "vignette": "患者，发热，腹泻，汗出，脉促。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "太阳阳明协热利",
+    "expected_formula": "葛根芩连汤",
+    "key_symptoms": [
+      "发热",
+      "下利",
+      "汗出",
+      "脉促"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳/阳明",
+    "raw_symptoms": "发热，下利，汗出，脉促"
+  },
+  {
+    "case_id": "TCM-022",
+    "vignette": "患者近日出现小便不利，口渴，发热，脉浮。来诊时神清，精神可。",
+    "expected_syndrome": "蓄水证",
+    "expected_formula": "五苓散",
+    "key_symptoms": [
+      "小便不利",
+      "口渴",
+      "发热",
+      "脉浮"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳/阳明",
+    "raw_symptoms": "小便不利，口渴，发热，脉浮"
+  },
+  {
+    "case_id": "TCM-024",
+    "vignette": "患者，腹满时痛，食不下。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "太阴病证",
+    "expected_formula": "桂枝加芍药汤",
+    "key_symptoms": [
+      "腹满时痛",
+      "食不下"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阴病",
+    "raw_symptoms": "腹满时痛，食不下"
+  },
+  {
+    "case_id": "TCM-033",
+    "vignette": "患者，消渴，气上撞心，心中疼热，饥而不欲食，腹泻。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "厥阴病证",
+    "expected_formula": "乌梅丸",
+    "key_symptoms": [
+      "消渴",
+      "气上撞心",
+      "心中疼热",
+      "饥而不欲食",
+      "下利"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "厥阴病",
+    "raw_symptoms": "消渴，气上撞心，心中疼热，饥而不欲食，下利"
+  },
+  {
+    "case_id": "TCM-008",
+    "vignette": "患者近日出现发汗后，心下悸，喜按。来诊时神清，精神可。",
+    "expected_syndrome": "心阳虚证",
+    "expected_formula": "桂枝甘草汤",
+    "key_symptoms": [
+      "发汗后",
+      "心下悸",
+      "喜按"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发汗后，心下悸，喜按"
+  },
+  {
+    "case_id": "TCM-025",
+    "vignette": "患者，腹泻不止，心下痞硬，表证未解。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "太阴虚寒下利证",
+    "expected_formula": "桂枝人参汤",
+    "key_symptoms": [
+      "下利不止",
+      "心下痞硬",
+      "表证未解"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阴病",
+    "raw_symptoms": "下利不止，心下痞硬，表证未解"
+  },
+  {
+    "case_id": "TCM-011",
+    "vignette": "就诊患者自述往来寒热，胸胁部胀满不适，默默不欲饮食，心烦喜呕，口苦，咽干，目眩。",
+    "expected_syndrome": "少阳病证",
+    "expected_formula": "小柴胡汤",
+    "key_symptoms": [
+      "往来寒热",
+      "胸胁苦满",
+      "默默不欲饮食",
+      "心烦喜呕",
+      "口苦",
+      "咽干",
+      "目眩"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳病",
+    "raw_symptoms": "往来寒热，胸胁苦满，默默不欲饮食，心烦喜呕，口苦，咽干，目眩"
+  },
+  {
+    "case_id": "TCM-021",
+    "vignette": "患者，大便干结如羊屎，小便数，不更衣十日无所苦。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "脾约证",
+    "expected_formula": "麻子仁丸",
+    "key_symptoms": [
+      "大便干结如羊屎",
+      "小便数",
+      "不更衣十日无所苦"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "大便干结如羊屎，小便数，不更衣十日无所苦"
+  },
+  {
+    "case_id": "TCM-019",
+    "vignette": "患者潮热，大便硬，腹满，能食，放屁，为求中医诊治而来。",
+    "expected_syndrome": "阳明腑实轻证",
+    "expected_formula": "小承气汤",
+    "key_symptoms": [
+      "潮热",
+      "大便硬",
+      "腹满",
+      "能食",
+      "放屁"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "潮热，大便硬，腹满，能食，放屁"
+  },
+  {
+    "case_id": "TCM-034",
+    "vignette": "患者虚烦不得眠，心中懊憹，反复颠倒，为求中医诊治而来。",
+    "expected_syndrome": "热扰胸膈证",
+    "expected_formula": "栀子豉汤",
+    "key_symptoms": [
+      "虚烦不得眠",
+      "心中懊憹",
+      "反复颠倒"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病/阳明病",
+    "raw_symptoms": "虚烦不得眠，心中懊憹，反复颠倒"
+  },
+  {
+    "case_id": "TCM-006",
+    "vignette": "患者发热恶寒明显，有汗出，项背部僵硬不适几几，为求中医诊治而来。",
+    "expected_syndrome": "太阳中风证",
+    "expected_formula": "桂枝加葛根汤",
+    "key_symptoms": [
+      "发热恶寒",
+      "有汗",
+      "项背强几几"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发热恶寒，有汗，项背强几几"
+  },
+  {
+    "case_id": "TCM-005",
+    "vignette": "一患者来诊，主诉：恶寒明显发热，无汗出，咳气喘，心下有水气，干呕。",
+    "expected_syndrome": "外寒内饮证",
+    "expected_formula": "小青龙汤",
+    "key_symptoms": [
+      "恶寒发热",
+      "无汗",
+      "咳喘",
+      "心下有水气",
+      "干呕"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "恶寒发热，无汗，咳喘，心下有水气，干呕"
+  },
+  {
+    "case_id": "TCM-007",
+    "vignette": "患者，汗漏不止，恶风，小便难，四肢微急。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "太阳中风兼阳虚证",
+    "expected_formula": "桂枝加附子汤",
+    "key_symptoms": [
+      "汗漏不止",
+      "恶风",
+      "小便难",
+      "四肢微急"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "汗漏不止，恶风，小便难，四肢微急"
+  },
+  {
+    "case_id": "TCM-028",
+    "vignette": "患者小便不利，腹痛，四肢沉重疼痛，腹泻，为求中医诊治而来。",
+    "expected_syndrome": "少阴水气证",
+    "expected_formula": "真武汤",
+    "key_symptoms": [
+      "小便不利",
+      "腹痛",
+      "四肢沉重疼痛",
+      "下利"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阴病",
+    "raw_symptoms": "小便不利，腹痛，四肢沉重疼痛，下利"
+  },
+  {
+    "case_id": "TCM-003",
+    "vignette": "一患者来诊，主诉：项背部僵硬不适几几，无汗出，恶风。",
+    "expected_syndrome": "太阳伤寒证",
+    "expected_formula": "葛根汤",
+    "key_symptoms": [
+      "项背强几几",
+      "无汗",
+      "恶风"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "项背强几几，无汗，恶风"
+  },
+  {
+    "case_id": "TCM-037",
+    "vignette": "患者，往来寒热，胸胁部胀满不适，呕吐，心下急痛。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "少阳阳明合病",
+    "expected_formula": "大柴胡汤",
+    "key_symptoms": [
+      "往来寒热",
+      "胸胁苦满",
+      "呕吐",
+      "心下急痛"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阳/阳明",
+    "raw_symptoms": "往来寒热，胸胁苦满，呕吐，心下急痛"
+  },
+  {
+    "case_id": "TCM-038",
+    "vignette": "一患者来诊，主诉：少阴病，始得之，反发热，脉沉。",
+    "expected_syndrome": "少阴兼表证",
+    "expected_formula": "麻黄附子细辛汤",
+    "key_symptoms": [
+      "少阴病",
+      "始得之",
+      "反发热",
+      "脉沉"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阴病",
+    "raw_symptoms": "少阴病，始得之，反发热，脉沉"
+  },
+  {
+    "case_id": "TCM-016",
+    "vignette": "患者，高热，大汗出，大烦渴，脉洪大。前来就诊，要求中医药治疗。",
+    "expected_syndrome": "阳明经热证",
+    "expected_formula": "白虎汤",
+    "key_symptoms": [
+      "高热",
+      "大汗出",
+      "大烦渴",
+      "脉洪大"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "高热，大汗出，大烦渴，脉洪大"
+  },
+  {
+    "case_id": "TCM-041",
+    "vignette": "就诊患者自述小便不利，发热，口渴，脉浮。",
+    "expected_syndrome": "膀胱气化不利证",
+    "expected_formula": "五苓散",
+    "key_symptoms": [
+      "小便不利",
+      "发热",
+      "口渴",
+      "脉浮"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "小便不利，发热，口渴，脉浮"
+  },
+  {
+    "case_id": "TCM-043",
+    "vignette": "一患者来诊，主诉：腹满胀痛，潮热，大便不通，手足汗出。",
+    "expected_syndrome": "阳明腑实证",
+    "expected_formula": "大承气汤",
+    "key_symptoms": [
+      "腹满胀痛",
+      "潮热",
+      "大便不通",
+      "手足汗出"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "腹满胀痛，潮热，大便不通，手足汗出"
+  },
+  {
+    "case_id": "TCM-030",
+    "vignette": "一患者来诊，主诉：手足厥寒，脉细欲绝。",
+    "expected_syndrome": "厥阴血虚寒凝证",
+    "expected_formula": "当归四逆汤",
+    "key_symptoms": [
+      "手足厥寒",
+      "脉细欲绝"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "厥阴病",
+    "raw_symptoms": "手足厥寒，脉细欲绝"
+  },
+  {
+    "case_id": "TCM-027",
+    "vignette": "患者近日出现心中烦，不得卧，口干，舌红少苔。来诊时神清，精神可。",
+    "expected_syndrome": "少阴热化证",
+    "expected_formula": "黄连阿胶汤",
+    "key_symptoms": [
+      "心中烦",
+      "不得卧",
+      "口干",
+      "舌红少苔"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "少阴病",
+    "raw_symptoms": "心中烦，不得卧，口干，舌红少苔"
+  },
+  {
+    "case_id": "TCM-045",
+    "vignette": "患者来诊，表现有胸满、心脏负担，课程强调胸满去芍药。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "桂枝去芍药汤类",
+    "key_symptoms": [
+      "胸满、心脏负担",
+      "课程强调胸满去芍药"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-031",
+    "vignette": "患者少腹急结或硬满，小便自利，其人如狂或善忘，为求中医诊治而来。",
+    "expected_syndrome": "太阳蓄血证",
+    "expected_formula": "桃核承气汤",
+    "key_symptoms": [
+      "少腹急结或硬满",
+      "小便自利",
+      "其人如狂或善忘"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "少腹急结或硬满，小便自利，其人如狂或善忘"
+  },
+  {
+    "case_id": "TCM-004",
+    "vignette": "一患者来诊，主诉：发热恶寒明显，无汗出，烦躁不安，身痛，脉浮紧。",
+    "expected_syndrome": "表寒里热证",
+    "expected_formula": "大青龙汤",
+    "key_symptoms": [
+      "发热恶寒",
+      "无汗",
+      "烦躁",
+      "身痛",
+      "脉浮紧"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发热恶寒，无汗，烦躁，身痛，脉浮紧"
+  },
+  {
+    "case_id": "TCM-044",
+    "vignette": "患者近日出现心下痞硬，噫气不除，反胃呕吐。来诊时神清，精神可。",
+    "expected_syndrome": "胃虚痰阻证",
+    "expected_formula": "旋覆代赭汤",
+    "key_symptoms": [
+      "心下痞硬",
+      "噫气不除",
+      "反胃呕吐"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "心下痞硬，噫气不除，反胃呕吐"
+  },
+  {
+    "case_id": "TCM-018",
+    "vignette": "一患者来诊，主诉：大便硬结，潮热谵语，腹满拒按，手足濈然汗出，脉沉实。",
+    "expected_syndrome": "阳明腑实重证",
+    "expected_formula": "大承气汤",
+    "key_symptoms": [
+      "大便硬结",
+      "潮热谵语",
+      "腹满拒按",
+      "手足濈然汗出",
+      "脉沉实"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "阳明病",
+    "raw_symptoms": "大便硬结，潮热谵语，腹满拒按，手足濈然汗出，脉沉实"
+  },
+  {
+    "case_id": "TCM-010",
+    "vignette": "就诊患者自述发汗后，身疼痛，脉沉迟。",
+    "expected_syndrome": "营血不足证",
+    "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+    "key_symptoms": [
+      "发汗后",
+      "身疼痛",
+      "脉沉迟"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发汗后，身疼痛，脉沉迟"
+  },
+  {
+    "case_id": "TCM-047",
+    "vignette": "患者来诊，表现有发汗后津血亏虚而身疼痛。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "新加汤",
+    "key_symptoms": [
+      "发汗后津血亏虚而身疼痛"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-002",
+    "vignette": "患者近日出现发热，恶寒明显，无汗出，身痛腰痛，骨节疼痛，脉浮紧，气气喘。来诊时神清，精神可。",
+    "expected_syndrome": "太阳伤寒证",
+    "expected_formula": "麻黄汤",
+    "key_symptoms": [
+      "发热",
+      "恶寒",
+      "无汗",
+      "身痛腰痛",
+      "骨节疼痛",
+      "脉浮紧",
+      "气喘"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "发热，恶寒，无汗，身痛腰痛，骨节疼痛，脉浮紧，气喘"
+  },
+  {
+    "case_id": "TCM-049",
+    "vignette": "患者来诊，表现有中焦水饮、脐下悸、气上冲。请辨证论治。",
+    "expected_syndrome": "太阳病方证",
+    "expected_formula": "茯苓桂枝白术甘草汤",
+    "key_symptoms": [
+      "中焦水饮、脐下悸、气上冲"
+    ],
+    "source": "formula-patterns.md",
+    "channel": "太阳病方证"
+  },
+  {
+    "case_id": "TCM-040",
+    "vignette": "患者近日出现腹泻，肠鸣，心下痞硬，干呕。来诊时神清，精神可。",
+    "expected_syndrome": "寒热错杂痞证",
+    "expected_formula": "半夏泻心汤",
+    "key_symptoms": [
+      "下利",
+      "肠鸣",
+      "心下痞硬",
+      "干呕"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "下利，肠鸣，心下痞硬，干呕"
+  },
+  {
+    "case_id": "TCM-032",
+    "vignette": "一患者来诊，主诉：少腹硬满，小便自利，发狂，善忘，大便色黑。",
+    "expected_syndrome": "太阳蓄血重证",
+    "expected_formula": "抵当汤",
+    "key_symptoms": [
+      "少腹硬满",
+      "小便自利",
+      "发狂",
+      "善忘",
+      "大便色黑"
+    ],
+    "source": "伤寒论金标准",
+    "channel": "太阳病",
+    "raw_symptoms": "少腹硬满，小便自利，发狂，善忘，大便色黑"
+  }
+]

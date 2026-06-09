@@ -1,0 +1,830 @@
+{
+  "variant": "minimal",
+  "model_key": "mistral-small-latest",
+  "model_label": "Mistral-Small",
+  "cases": [
+    {
+      "case_id": "TCM-010",
+      "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "营血不足证",
+        "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+        "key_symptoms": [
+          "发汗后",
+          "身疼痛",
+          "脉沉迟"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n1. **主要症状分析：**\n   - 发汗后：表现为外感之邪由表出，表示邪气尚在表层或刚刚发散。\n   - 身疼痛：多为表证未解，或夹杂内伤，或邪留肌表，复因发汗失调。\n   - 脉沉迟：脉沉提示邪邪偏重于肌肉或络脉，迟则示邪实或阴不足。\n\n2. **结合症状分析：**\n   - 身疼痛伴发汗：可能是发汗过多导致正气亏耗，或邪未完全散尽，邪气困于肌表。\n   - 脉沉迟：说明邪气深入而非表浅，或有阴虚内热，或气血运行迟滞。\n\n3. **辨证方向：**\n   - 表证未解：发汗未完全解表，邪尚在表层或刚出表。\n   - 气血运行不畅：身疼痛，脉沉迟提示气血不能顺畅运行。\n   - 阴虚火旺或阴虚热炽：脉沉迟提示有阴虚之象，发汗导致阴液亏耗，使阴虚内热未能平息。\n\n【最终辨证】：  \n**风邪未解，阴虚内热，气血亏虚为主。**\n\n【推荐经方】：  \n**#桂枝茯苓丸#**（若考虑血瘀）或  \n**#复方六味地黄丸#**（补阴养阴），结合调理阴虚内热，佐以解表药如柴胡、葛根等。\n\n【建议方案】：  \n以调和营卫为重，首选**桂枝汤**配合清热滋阴的方剂，调整气血，解邪未尽之邪，促使邪气由表及里得以逐步清除。\n\n---\n\n**总结：**  \n患者发汗后身疼痛，脉沉迟，显示邪在肌表未解，阴血亏耗且有内热，宜用调和营卫、滋阴清热之法，推荐以解表调理结合滋阴养阴的经方，具体依据辨证细节调整。"
+    },
+    {
+      "case_id": "TCM-172",
+      "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "呕吐证",
+        "expected_formula": "小半夏汤",
+        "key_symptoms": [
+          "诸呕吐",
+          "谷不得下者"
+        ],
+        "explanation": ""
+      },
+      "output": "辨证推理过程：\n\n1. 主要症状：呕吐，谷不得下，表现为呕吐不爽，食欲不振，可能伴有胸闷、腹胀等。谷不得下提示食滞不下，胃气不舒。\n\n2. 辩证分析：\n   - 呕吐可以由胃气逆滞引起，表现为胃失和降。\n   - 谷不得下说明胃中食滞，气机阻滞。\n   - 结合症状，疑为胃气郁滞，食滞内阻，胃失和降。\n\n3. 证候总结：\n   - 胃气郁滞，食滞内阻为主要证候。\n   - 可能伴有脘腹胀满、嗳腐不除、苔厚腻、脉滑或濡。\n\n4. 辩证类型：\n   - 胃中有滞，胃气郁结，阻滞升降，导致呕吐。\n\n最终结论：患者属于“胃滞证”。\n\n推荐经方： **“保和丸”**。\n\n理由：\n- 保和丸具有消食导滞、和胃降逆的功效，适用于胃滞所致的呕吐。\n- 它能调和中焦、疏导胃气，有助于缓解呕吐和食滞不下的症状。\n\n建议：\n- 调整饮食，避免油腻生冷。\n- 配合服用保和丸，配合中医调理，可标本兼治。"
+    },
+    {
+      "case_id": "TCM-130",
+      "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "太阳中风证",
+        "expected_formula": "桂枝加葛根汤",
+        "key_symptoms": [
+          "发热恶寒",
+          "有汗",
+          "项背强几几"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者表现为发热、恶寒明显、汗多、项背部僵硬不适。这些症状提示风寒外感，具有外邪侵犯肌表，导致表证尚未完全解，且寒邪拘挛筋骨。恶寒重于发热，汗出则说明阳气在外，正逐渐逼出，表证尚存。\n\n根据症状，初步辨为“风寒感冒”。同时，项背部僵硬不适提示风邪入侵筋骨，可能涉及风邪闭阻经络，导致肌筋拘挛或痉挛。若考虑其动邪偏于肌表和筋骨，亦可具风邪拘挛的表现。\n\n【用药原则】：\n- 解表散寒\n- 温经通络\n- 改善筋骨不适\n\n【推荐经方】：\n《葛根汤》\n\n理由：\n1. 葛根汤用以解表散寒，尤其针对项背僵硬、头痛、发热恶寒等证。\n2. 方中葛根善解项背强直，升阳止头痛。\n3. 生姜、大枣协助发汗散寒。\n4. 适用于风寒束表，未解清的外感风寒证。\n\n【结论】：\n建议以《葛根汤》为主，配合饮食休息，若症状持续不缓或加重，应及时就医及调整治疗方案。"
+    },
+    {
+      "case_id": "TCM-009",
+      "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚烦躁证",
+        "expected_formula": "干姜附子汤",
+        "key_symptoms": [
+          "昼日烦躁不得眠",
+          "夜而安静",
+          "脉沉微"
+        ],
+        "explanation": ""
+      },
+      "output": "辨证推理过程：\n\n1. 症状分析：患者昼夜表现不同，白天烦躁不安，难以入睡，夜间相对安静，无明显疼痛或其他明显证候。脉沉微，提示气血不足或阴阴不养。  \n\n2. 关键点总结：\n   - 昼烦夜静：白天烦躁，夜间安静，反映心神不宁与阴虚内热或阴虚火旺的可能性。\n   - 不得眠：失眠，主要考虑阴虚失养导致的心神不宁。\n   - 脉沉微：气血不足，阴虚或阴虚火旺表现。\n\n3. 辨证分析：\n   - 心阴虚：心阴不足，不能养神，导致心烦失眠，昼烦夜静。\n   - 阴虚火旺：阴虚火旺，内热上升，扰乱心神，导致白天烦躁不安。\n   - 脉沉微：提示阴虚程度较重，气血虚弱。\n\n4. 结合症候分析：\n   - 主要表现阴虚，兼有心神不宁和失眠。\n   - 脉沉微进一步表明阴虚较深。\n\n建议重点在于滋阴、安神。\n\n最终结论：\n应以滋阴清热、平肝潜阳、安神定志为主的经方。\n\n推荐方剂：\n【天王补心丹】或【朱砂安神丸】\n\n由于患者表现为心阴虚证，建议采用【天王补心丹】加减，具体为：\n- 主要用药：生地、丹皮、柏子仁、远志、酸枣仁、茯苓、五味子等，滋阴养心，安神除烦。\n\n总结：\n辨证为阴虚火旺引起的心神不宁证，建议采用滋阴潜阳、安神定志的经方，如【天王补心丹】以调理。"
+    },
+    {
+      "case_id": "TCM-095",
+      "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "气滞便秘证",
+        "expected_formula": "厚朴三物汤",
+        "key_symptoms": [
+          "痛而闭",
+          "腹满不减"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者表现为「痛而闭，腹满不减」，且近期新感，提示外邪侵袭，可能导致气机郁滞。自服西药无效，说明内在痰湿阻滞、气机不畅。结合腹满不减，可能属湿阻中焦，或气滞兼痰滞。\n\n考虑到“痛而闭”表现，提示气滞血瘀，但腹满不减表明湿滞较重且持久，加之新感袭表，证属“外湿内困，脏腑气滞”。若腹满、胀感明显，多由湿邪阻滞中焦所致；痛则多因气滞血瘀或寒凝。\n\n【最终辨证结论】\n湿阻中焦，气滞血瘀，外邪未尽。湿邪郁阻，阻滞气机，导致腹满痛、不得解，外邪未除为主要病机。\n\n【推荐经方】\n推荐《理中丸》，以芳香温中、化湿和中，调和脾胃，使湿邪逐出，气机通畅，腹满痛减。\n\n如兼有寒凉感加重者，可考虑加减温阳散寒之法配合调整，但基本方应以理中丸为主。\n\n总结：湿阻中焦，气滞血瘀为核心，建议以理中丸温中化湿，调理脾胃，解除腹满痛。"
+    },
+    {
+      "case_id": "TCM-153",
+      "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "太阴虚寒证",
+        "expected_formula": "理中汤",
+        "key_symptoms": [
+          "腹满时痛",
+          "食不下",
+          "自利不渴",
+          "呕吐"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证论治分析】\n\n一、患者症状归纳：\n- 腹满时痛，有明显的腹部胀痛感\n- 食欲不振，进食困难\n- 自觉排便正常（自利不渴，说明没有明显的口渴）\n- 有呕吐表现\n- 欲服中药调理，表现对治疗有一定的依赖意愿\n\n二、症状辨证分析：\n1. 腹满时痛，提示腹中气滞或湿阻，可能涉及脾胃功能失调；\n2. 食不下，说明消化功能减弱或脾胃虚弱；\n3. 呕吐，提示胃气不顺，可能有胃气逆反或痰湿阻滞；\n4. 自利不渴，表明内火不盛或阴虚内热不明显，偏向于湿阻或中气不足。\n\n考虑上述症状，结合中医辨证：主要是脾虚中阻，湿气困阻，导致气机失调，胃气升逆所引起的腹胀、疼痛、呕吐等。\n\n三、证候总结：\n- 脾虚湿阻证：脾虚导致运化无力，湿邪内生，阻滞中焦，表现为腹满、胀痛、食少、呕吐。\n- 胃气不畅：胃气逆升，导致呕吐。\n\n四、建议治疗的经方：\n根据上述辨证，建议采用“香砂六君子汤”或者“温中散寒，理气和胃”的方剂。\n\n最合适的经方：**香砂六君子汤**\n\n理由：\n- 组方中四君子汤（人参、白术、茯苓、炙甘草）补益脾气\n- 陈皮、砂仁、莱菔子祛湿行气，调和胃气\n- 具有健脾开郁、理气和胃的作用，适合湿阻脾胃、气机失调导致的腹胀、呕吐。\n\n【最终结论】：\n建议采用“香砂六君子汤”进行调理，以健脾益气、除湿行气，缓解腹满、胀痛、呕吐等症状。如症状持续未改善，应结合具体证候进一步调整方药。"
+    },
+    {
+      "case_id": "TCM-076",
+      "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "水饮凌心证",
+        "expected_formula": "半夏麻黄丸",
+        "key_symptoms": [
+          "心下悸",
+          "半夏麻黄丸主之"
+        ],
+        "explanation": ""
+      },
+      "output": "### 辨证推理过程\n\n患者自述心下悸，表现为心悸不安、胸闷、气短等症状，属于心气不足或阴虚火旺的表现。结合“半夏麻黄丸”的主治特点，其主要功用为化痰止喘、平喘、散寒，适用于因外寒或痰阻引起的咳喘症候。\n\n**分析：**\n\n1. **心下悸：** 多由心血不足、心气不足或阴虚火旺所致。  \n2. **伴随症状判断：** 如果有咳嗽、咳痰、喘促，提示存在痰湿内阻。  \n3. **药物特点：** 半夏麻黄丸主要用以祛痰、散寒、平喘。  \n4. **辨证：**  \n   - 若为痰湿阻滞，气机不畅，表现为咳喘、胸闷、心烦。  \n   - 若为外感风寒，表现为恶寒、发热、咳嗽。  \n   - 如果伴有心气虚弱，可能以心气不足为主，表现为心悸、气短。\n\n综合考虑，患者心下悸伴有咳喘，符合外寒束肺、痰阻气道的证候，且无明显虚热、阴虚表现。\n\n### 结论\n\n**辨证：** 风寒束肺，痰阻气道证。\n\n**推荐经方：**  \n**半夏麻黄丸** — 祛风散寒，化痰止喘，适用于外寒痰阻引起的咳喘，同时对心下悸有调节作用。\n\n**建议：** 根据临床具体情况，辅以调理心气或补阴措施，确保辨证合理用药。\n\n---\n\n**总结：** 患者以心下悸为主要表现，伴有咳喘、痰多，符合风寒痰阻证候，宜用“半夏麻黄丸”祛寒化痰、止喘，兼顾调节心气。"
+    },
+    {
+      "case_id": "TCM-015",
+      "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "火逆证",
+        "expected_formula": "栀子豉汤",
+        "key_symptoms": [
+          "脉浮热甚",
+          "反灸之",
+          "此为实",
+          "实以虚治",
+          "因火而动",
+          "必咽燥吐血"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者表现：脉浮、热甚，说明体表有实热；反灸，可能加重症状，提示火实旺盛；咽燥、吐血，说明体内火旺上炎，外加燥热损伤津液。\n\n分析：脉浮而热，反灸后加重，提示实热内盛。咽燥吐血表明津液耗伤，火热炽盛导致胃肠及咽喉上炎。虚证未明显表现，但伴有津液亏耗，兼有虚火上炎的因素。\n\n【辨证结论】  \n火旺上炎，津亏血溢，为实火内盛兼津亏的证候。火实旺盛，不能用虚泻之法，要清热解毒，滋阴养血。\n\n【经方推荐】  \n**银翘解毒丸**  \n主要功能：清热解毒，疏散风热，适用于咽喉肿痛、热象明显、口干、吐血等实热炽盛之症；同时有养阴润燥作用，有助于改善津液亏耗。\n\n若加重火热，伴有明显出血，可结合**清营汤**或**清热解毒饮**等加减使用，但应避免用虚泻之药，以免误伤虚津。\n\n【总结】  \n此患者属实火上炎，伴津液亏损，应以清热解毒、滋阴润燥为主，经方为银翘解毒丸。"
+    },
+    {
+      "case_id": "TCM-069",
+      "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "远血证",
+        "expected_formula": "黄土汤",
+        "key_symptoms": [
+          "下血",
+          "先便后血",
+          "血色暗"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证论治分析】\n\n一、症状分析：\n- 下血，先便后血，血色暗，持续数日。\n- 病程较长，血色暗示瘀血较重，且血不易新鲜，可能血行不畅或血虚生瘀。\n- 先便后血，说明大便通畅，但行血时必然涉及下焦血脉失养或气血不畅。\n\n二、辨证要点：\n- 暗色血，提示瘀血现象严重，经久不愈。\n- 病持数日，血不鲜，为慢性或久病转化的瘀血或血虚表现。\n- 无明显湿热或热象，但血行阻滞为主要问题。\n\n三、辨证结论：\n- 以瘀血为主要病机，兼血虚、气滞。\n\n【治疗原则】\n活血祛瘀，益气养血，调和营卫。\n\n【推荐经方】\n**溫經湯**：温经汤具有活血祛瘀、温经散寒、调和血脉的作用，适用于血暗、血行不畅之证。\n\n或结合补血的药物如八珍汤加减，促使血色改善，扶正固本。\n\n【总结】\n建议采用活血散瘀、益气养血的经方，如溫經湯，结合调摄，改善血色暗、稳定出血。"
+    },
+    {
+      "case_id": "TCM-084",
+      "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "胃反证",
+        "expected_formula": "大半夏汤",
+        "key_symptoms": [
+          "胃反呕吐者",
+          "大半夏汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 202606081800361741608306DJiYlN)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-186",
+      "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴呕逆证",
+        "expected_formula": "四逆汤",
+        "key_symptoms": [
+          "呕而脉弱",
+          "小便复利",
+          "身有微热",
+          "见厥者难治"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 20260608180036116267229ExkxzWbk)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-109",
+      "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "邪热壅肺证",
+        "expected_formula": "麻黄杏仁甘草石膏汤",
+        "key_symptoms": [
+          "下后不可更行桂枝汤",
+          "若汗出而喘",
+          "无大热者"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 20260608180046933163975dflAVcep)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-117",
+      "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴咽疮证",
+        "expected_formula": "苦酒汤",
+        "key_symptoms": [
+          "少阴病",
+          "咽中伤",
+          "生疮",
+          "不能语言",
+          "声不出"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 20260608180046963427915YnyGNOT8)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-184",
+      "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "湿热下利证",
+        "expected_formula": "白头翁汤",
+        "key_symptoms": [
+          "热利下重",
+          "腹痛",
+          "里急后重"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 2026060818005878673303TV6DC0IX)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-177",
+      "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "虚寒黄疸证",
+        "expected_formula": "小建中汤",
+        "key_symptoms": [
+          "黄疸病",
+          "小便色不变",
+          "欲自利",
+          "腹满而喘"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.015812, need quota: ＄0.018384 (request id: 2026060818005863793081R8rWJVhA)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-014",
+      "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "阳虚水泛重证",
+        "expected_formula": "真武汤",
+        "key_symptoms": [
+          "少阴病",
+          "二三日不已",
+          "至四五日",
+          "腹痛",
+          "小便不利",
+          "四肢沉重疼痛"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证论治】\n\n一、症状分析：\n- 少阴病证，多表现为手脚冰冷、少腹厥寒、脉沉迟。\n- 持续二三日不愈，演变至四五日，出现腹痛、小便不利（涩、小便少、困难）、四肢沉重疼痛。\n\n二、辨证分析：\n1. 病因病机：少阴病，以里寒为主，寒邪内盛，阻滞气机，导致阴寒内结，表现为腹痛、小便不利、四肢沉重。\n2. 证候特征：\n   - 腹痛，偏寒重，或伴有腹部冷感；\n   - 小便不利，提示膀胱气化功能受阻，寒邪凝滞；\n   - 四肢沉重疼痛，寒邪侵袭肌腠，表现为沉重、麻木。\n3. 疾病发展：由里寒困阻少阴，逐渐演变，寒邪未解，故腹痛持续，寒凝气滞。\n\n三、辨证结论：\n【少阴寒凝证】——少阴病，寒邪内结，蕴于里，阻滞气机，表现为腹痛、小便不利、四肢沉重。\n\n四、治疗原则：\n祛寒解郁、温暖少阴、调和气血。\n\n五、推荐经方：\n【实用经方】：【桃核承气汤】或【温经汤】：\n- **桃核承气汤**：以桃仁、核桃仁温通血脉，益气活血，适用于寒凝气滞，腹部疼痛、小便不利；\n- **温经汤**：温阳散寒，调理少阴寒邪，适合寒邪较重，伴有四肢沉重。\n\n六、具体用药建议：\n- 采用**桃核承气汤**为基础，加入适量的桂枝、甘草以增强温阳散寒、调和气血；\n- 若症状偏重于寒冷感，可考虑加用附子（经过炮制以安全使用）。\n\n【总结】：\n本患者属少阴寒凝证，建议采用温补少阴，祛寒通络的经方【桃核承气汤】，配合苛寒邪逐除，温阳散寒，调和气血，改善寒凝腹痛、小便不利及四肢沉重的症候。"
+    },
+    {
+      "case_id": "TCM-042",
+      "vignette": "腹满大实痛，便秘，患者来诊求治。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "太阴兼实证",
+        "expected_formula": "桂枝加大黄汤",
+        "key_symptoms": [
+          "腹满大实痛",
+          "便秘"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者表现为腹满、大实、疼痛、便秘，提示腹部胀满，按之坚实，伴有排便困难，属于实证范畴。根据症状分析，腹满大实、多因气滞或湿热所致，但腹痛明显且坚实，偏向于实热阻滞或气滞血瘀。\n\n结合便秘，说明大肠传导失常，加之腹部胀满实疼，可能由热结或气滞引起。若伴有发热、口干、苔厚黄，则热实较重；若无明显热象，则气滞血瘀或湿阻较为常见。\n\n总体来看，表现为实証，热邪炽盛或气血阻滞为主要病机，建议以疏通大肠、泄热除滞为基础。\n\n【最终结论】\n\n推荐方剂：**大承气汤**。此方善于清热泄实，通畅大肠，对于腹满疼痛、便秘的实热证十分适宜。可根据具体热象调整剂量与辅以调和气血的药物（如加减使用）。\n\n**提示**：患者如伴有高热、烦躁、舌苔黄厚，应以烈性大热证施用；如腹部坚硬明显，伴有呕吐热物，则更为适合。\n\n【总结】\n\n诊断为热邪蕴结、实证证候，建议用**大承气汤**。"
+    },
+    {
+      "case_id": "TCM-100",
+      "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "气分水饮证",
+        "expected_formula": "桂枝去芍药加麻黄细辛附子汤",
+        "key_symptoms": [
+          "气分",
+          "心下坚",
+          "大如盘",
+          "边如旋杯"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.018310, need quota: ＄0.018384 (request id: 20260608180118731950678VX9rV3Rd)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-057",
+      "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胸痹证",
+        "expected_formula": "瓜蒌薤白白酒汤",
+        "key_symptoms": [
+          "胸痹",
+          "喘息咳唾",
+          "胸背痛",
+          "短气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.018310, need quota: ＄0.018384 (request id: 20260608180121545376577hDWaNwlJ)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-160",
+      "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴血虚寒凝证",
+        "expected_formula": "当归四逆汤",
+        "key_symptoms": [
+          "手足厥寒",
+          "脉细欲绝"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'user quota is not enough (request id: 20260608180130192496147gv4v8q5)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-050",
+      "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "厥阴头痛证",
+        "expected_formula": "吴茱萸汤",
+        "key_symptoms": [
+          "干呕吐涎沫",
+          "头痛吴茱萸汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "当然，我会根据你提供的症状进行详细的辨证论治分析。\n\n一、患者症状分析：\n- 干呕吐涎沫：表现为呕吐少量涎沫，且干燥。提示胃气不降或胃阴不足。\n- 头痛：具体部位未描述，但伴头痛常见于外感风邪、内伤肝郁或内热。\n- 结合“干呕吐涎沫”与头痛，可能涉及胃阴不足、肝气郁结或外感邪气。\n\n二、辨证分析：\n1. 胃阴不足证：干呕吐涎沫且口燥，属胃阴亏虚，难以生津，导致干呕。\n2. 肝气郁结：头痛多与肝气郁结有关，可能使胃气逆逆，出现干呕。\n3. 外邪侵袭：风邪袭表也可引起头痛、呕吐，但伴随干燥不多，较侧重内伤。\n\n综合来看，患者主要表现为胃阴不足引起的干呕，加上肝郁影响，导致头痛。\n\n三、治疗原则：\n养阴和解郁，疏肝和胃，止呕，是本病例的主要目标。\n\n四、推荐经方：\n**吴茱萸汤**：具有散寒止呕，调理胃肠的功效。虽适用于寒邪引起的呕吐，但考虑到患者的干呕和头痛，建议调整。\n\n实际应用中，若以“干呕、胃阴虚为主”偏向，可考虑“加味醒胃汤”或“益胃汤”等，但基于题中指明“吴茱萸汤主之”，且吴茱萸辛热能散逆气，适合寒邪。\n\n**结论：**\n建议用【吴茱萸汤】辨证论治，重在温中散寒，调和胃气，止呕。如需更全面调理，可结合养阴润燥的中药，改善干燥症状。\n\n希望这份分析能帮助患者获得有效的调理。"
+    },
+    {
+      "case_id": "TCM-030",
+      "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "阳明腑实轻证",
+        "expected_formula": "小承气汤",
+        "key_symptoms": [
+          "潮热",
+          "大便硬",
+          "腹满",
+          "能食",
+          "放屁"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证分析】\n\n1. 症状分析：\n- 潮热：表现为潮热多在午后或夕阳时段，反映体内阴虚火旺。\n- 大便硬：便秘，说明肠道津液不足，腑气不畅。\n- 腹满：腹部胀满，伴随食欲尚可，提示气机不畅或脾胃功能失调。\n- 能食：消化功能尚存，但腹满、便硬显示脾胃气机受阻。\n- 放屁：气滞为主，说明气机不畅。\n- 精神不振：反映气血不足或肾阴虚引起的虚扰。\n\n2. 辨证要点：\n- 阴虚火旺：潮热明显，夜间或午后潮热，代表阴虚内热。\n- 气滞血瘀：腹满、放屁、便硬提示气机不畅，可能伴有血瘀。\n- 脾虚气滞：腹满、便硬、能食，表现脾胃功能失常。\n- 气血不足：精神不振，提示气血虚弱。\n\n3. 结合上述分析：\n主要表现为阴虚火旺，兼有气机不畅、脾虚。\n\n【辨证结论】\n阴虚火旺夹脾胃气机不畅。\n\n【经方推荐】\n**六一散（六一汤）**：由六一散（由甘草、白芍、生姜、桂枝、炙甘草、桂心、苏叶等组成）具有调和营卫，滋阴降火，宽中理气的作用，适合阴虚火旺伴气滞的情况。\n\n或可考虑**滋阴降火之剂**结合调理脾胃的方剂（如六君子汤变方），以滋阴降火，舒畅气机，改善症状。\n\n**总结：**建议应用**六一散**调理，以滋阴降火，配合维护脾胃运化功能的调理方法，辅助改善患者的症状。"
+    },
+    {
+      "case_id": "TCM-134",
+      "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚水泛证",
+        "expected_formula": "真武汤",
+        "key_symptoms": [
+          "发汗后",
+          "汗出不解",
+          "仍发热",
+          "心下悸",
+          "头眩",
+          "身瞤动"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.005572, need quota: ＄0.018384 (request id: 20260608180141584666062DSp4pNhd)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-137",
+      "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "寒热错杂痞证",
+        "expected_formula": "半夏泻心汤",
+        "key_symptoms": [
+          "下利",
+          "肠鸣",
+          "心下痞硬",
+          "干呕"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.005572, need quota: ＄0.018384 (request id: 202606081801426755961232H678Sds)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-125",
+      "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "下焦滑脱证",
+        "expected_formula": "赤石脂禹余粮汤",
+        "key_symptoms": [
+          "伤寒服汤药",
+          "下利不止",
+          "心下痞硬",
+          "服泻心汤已",
+          "复以他药下之",
+          "利不止"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者近期感染新感（可能为外邪侵袭），在服用伤寒方药后出现腹泻不止，伴有心下痞硬。腹泻不止，处理不当且用药未能止住，反复服用泻药甚至自行用西药，导致症势加重，说明邪热或痰湿阻滞消化系统，邪气未解或邪热内困。心下痞硬提示有气机郁结或热聚。结合症状，考虑为外邪夹湿热或湿热蕴结中焦，热邪壅滞而引起的腹泻。\n\n【辨证结果】 \n\n湿热蕴结中焦证。\n\n【治疗原则】\n\n清热利湿，调和中焦，止泻。\n\n【建议经方】\n\n推荐运用“猪苓汤”或“茵陈蒿汤”，其中“猪苓汤”针对湿热下注，利湿退热，调理中焦；“茵陈蒿汤”适用于湿热内盛，兼有瘙痒、黄疸的情况，但本例主要为湿热蕴结之腹泻。\n\n【最终结论】\n\n建议采用“猪苓汤”以清热利湿，调理脏腑，止腹泻，改善心下痞硬。必要时结合调理脾胃的辅助手段，避免盲目用西药，以逐步调理脾胃，祛除湿热。"
+    },
+    {
+      "case_id": "TCM-087",
+      "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "肠痈初起证",
+        "expected_formula": "大黄牡丹汤",
+        "key_symptoms": [
+          "肠痈",
+          "少腹肿痞",
+          "按之即痛如淋",
+          "小便自调"
+        ],
+        "explanation": ""
+      },
+      "output": "**辨证论治分析：**\n\n1. **患者症状分析：**  \n   - 少腹肿痞，按之即痛：提示有局部腹部的炎症或肿块，伴有疼痛。  \n   - 肠痈：为肠道局部的脓肿，说明有局部化脓性感染。  \n   - 小便自调：排尿正常，无明显尿路症状。  \n   - 病已数日：病程较短，急性过程为主。\n\n2. **辨证要点：**  \n   - 主要表现为局部肿痞、疼痛、化脓性感染，属于实证。  \n   - 少腹肿痞、痛，表明有狭阻，且有化脓迹象。  \n   - 小便自调说明未涉及膀胱或尿路经络的实热。\n\n3. **病机分析：**  \n   - 为正虚邪实兼夹，实证为局部炎症所致的热毒留阻，经络不通。  \n   - 病属实证，邪毒蕴结少腹，阻滞气机。\n\n4. **治疗原则：**  \n   - 清热解毒、散结消肿是关键。  \n   - 兼顾疏通经络，促使化脓排脓。\n\n**推荐经方：**  \n**泻白散合蒲灰散**或**十灰散**，其中：“十灰散”为经方专用于肠痈的代表方，具有清热解毒、散结排脓、凉血止痛的作用。\n\n**十灰散组成：**  \n- 石膏、滑石、龙胆草、大青叶、苦参、黄连、金银花、连翘、蒲公英、败酱草。\n\n**用法：**  \n水煎服，每日一剂，可根据病情逐步调整。\n\n**总结：**  \n此患者为肠痈，属局部热毒炽盛、邪毒留阻所致，建议用十灰散清热解毒、散结排脓，以达到消肿止痛、促使痈肿愈合的目的。"
+    },
+    {
+      "case_id": "TCM-118",
+      "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴咽痛寒证",
+        "expected_formula": "半夏散及汤",
+        "key_symptoms": [
+          "少阴病",
+          "咽中痛",
+          "半夏散及汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "辨证推理过程：\n\n1. **患者主诉：**咽中痛，提示咽喉不适，可能涉及少阴经或相关经络。\n\n2. **病机分析：**\n   - 少阴病指阴经亏虚，阴虚夹热或虚火上升的表现。\n   - 咽中痛为少阴经亏虚或虚火上炎的表现，多伴口干、咽干，少阴经的典型表现。\n   \n3. **结合其他表现：**\n   - 若无明显发热，口干而咽痛，偏阴虚火旺。\n   - 半夏散及汤主要用于痰湿壅阻或阴虚火旺引起的咽痛，亦能清热化痰。\n\n4. **辨证要点：**\n   - 阴虚火旺，肺阴不足，阴亏火旺导致咽干咽痛。\n   - 痰湿阻滞也可能存在，但更偏向阴虚火旺。\n\n**诊断结论：**患者典型表现为少阴阴虚火旺所致咽中痛，体现阴虚不养，火热上炎。\n\n---\n\n**建议的经方：**\n\n**号码：** 养阴清肺汤（或加味）\n\n**方药组成：**  \n- 沙参、麦冬、玉竹、五味子：养阴清肺，润燥止痛  \n- 生地、天冬：滋阴清热  \n- 半夏：化痰止咳（兼顾痰湿因素）  \n- 黄芩、黄连：清热燥湿（若邪热明显）\n\n**用法：**  \n根据患者具体表现调整药物比例，水煎服，日服一剂，连续调理。\n\n**总结：**  \n此患者属少阴阴虚火旺，咽喉疼痛，宜用养阴清肺汤以滋阴降火，缓解症状。"
+    },
+    {
+      "case_id": "TCM-070",
+      "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "近血证",
+        "expected_formula": "赤小豆当归散",
+        "key_symptoms": [
+          "下血",
+          "先血后便",
+          "血色鲜红"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.000884, need quota: ＄0.018384 (request id: 202606081801525866277462hnf7VOc)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-129",
+      "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "太阳中风证",
+        "expected_formula": "桂枝汤",
+        "key_symptoms": [
+          "发热",
+          "恶风",
+          "汗出",
+          "脉浮缓",
+          "鼻塞"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180153634043511RISfq8RY)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-018",
+      "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胃虚痰阻证",
+        "expected_formula": "旋覆代赭汤",
+        "key_symptoms": [
+          "心下痞硬",
+          "噫气不除",
+          "反胃呕吐"
+        ],
+        "explanation": ""
+      },
+      "output": "【辨证推理过程】\n\n患者表现心下痞硬、噫气不除、反胃呕吐等症状，提示胃气逆滞，可能涉及脾胃失和或气滞血瘀的问题。心下痞硬主要指胃脘部有胀满、坚硬感，噫气不除说明气机滞涩，反胃呕吐则表明胃气逆逆，从而影响正常的运化。\n\n结合症状考虑：\n- 心下痞硬，提示脾胃中焦气机受阻。\n- 噫气不除，说明气滞。\n- 反胃呕吐，又指胃气逆逆，可能有肝郁气滞引发的气滞化火。\n- 无明显发热、口渴等症，倾向于气机失调而非火热或寒凝。\n\n由此辨证为：气滞证，可能伴有脾虚或胃阴不足。\n\n【建议方药】\n\n最合适的经方为《半夏泻心汤》。方中半夏、干姜、黄芩、黄连可以和解少阳，理气宽中，降逆止呕；大枣补中益气，调和胃气。此方常用于胸胁部胀满，呕吐，反胃，气机郁滞引起的胃脘不适。\n\n如有肝郁气滞明显，可考虑加用柴胡、香附等疏肝解郁。\n\n【最终结论】\n\n辨证为“气滞证，兼有胃阴不足”，推荐使用《半夏泻心汤》为主要方药，调理气机，疏通胃气，缓解症状。如症状持续或复杂，建议结合调整脾胃虚弱或肝郁气滞的治疗思路。"
+    },
+    {
+      "case_id": "TCM-136",
+      "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胃虚痰阻证",
+        "expected_formula": "旋覆代赭汤",
+        "key_symptoms": [
+          "心下痞满",
+          "噫气不除",
+          "反胃"
+        ],
+        "explanation": ""
+      },
+      "output": "根据患者的症状分析：\n\n### 症状分析：\n- **心下痞满、反胃、噫气不除**：表现为胸腹部满闷、嗳气频繁，反映食积或胃气不畅。\n- **精神不振**：提示气虚或脾虚，影响气血生化。\n\n### 辩证思路：\n1. **胃气不畅**：嗳气不除、心下痞满，符合胃气逆滞的表现。\n2. **食积或脾虚**：心下痞满且伴精神不振，可能因脾虚运化不足，导致食滞不化，气机郁结。\n3. **气虚影响**：精神不振提示气虚，可导致气机不畅，加重胃肠症状。\n\n### 结合以上分析：\n- 主要证候为脾胃气虚夹食滞，气机不畅。\n\n### 推荐经方：\n**香砂六君子汤合保和丸**\n\n**原因：**\n- **香砂六君子汤**：温中散滞，调理脾胃，改善气滞反胃、心下痞满；\n- **保和丸**：化滞和中，化食积，改善噫气不除。\n\n### 综上所述：\n**辨证：脾虚夹食滞证**\n\n**建议方药：** 香砂六君子汤合保和丸\n\n此方既能调和脾胃，理气消滞，又能补益脾气，有助于缓解患者的症状。"
+    },
+    {
+      "case_id": "TCM-101",
+      "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "水饮停聚证",
+        "expected_formula": "枳术汤",
+        "key_symptoms": [
+          "心下坚",
+          "大如盘",
+          "边如旋盘",
+          "水饮所作"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180202893514164JYep4x70)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-082",
+      "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "水饮停肠证",
+        "expected_formula": "己椒苈黄丸",
+        "key_symptoms": [
+          "腹满",
+          "口干舌燥",
+          "肠间有水气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 202606081802085083667512UAQ3XEl)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-131",
+      "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚证",
+        "expected_formula": "桂枝甘草汤",
+        "key_symptoms": [
+          "发汗后",
+          "心下悸",
+          "喜按"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180203555545103vTxdaxY4)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-047",
+      "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阴病",
+        "expected_syndrome": "少阴兼表证",
+        "expected_formula": "麻黄附子细辛汤",
+        "key_symptoms": [
+          "少阴病",
+          "始得之",
+          "反发热",
+          "脉沉"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180212984839705VflFBXTQ)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-039",
+      "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "少阳病",
+        "expected_syndrome": "少阳烦惊证",
+        "expected_formula": "柴胡加龙骨牡蛎汤",
+        "key_symptoms": [
+          "伤寒八九日",
+          "下之",
+          "胸满烦惊",
+          "小便不利",
+          "谵语",
+          "一身尽重",
+          "不可转侧"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180213867494013r1SK101h)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-035",
+      "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+      "gold": {
+        "channel": "少阳/太阳",
+        "expected_syndrome": "太阳少阳并病",
+        "expected_formula": "柴胡桂枝汤",
+        "key_symptoms": [
+          "发热微恶寒",
+          "肢节烦痛",
+          "微呕",
+          "心下支结"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180218226874548CqefGU6G)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-059",
+      "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "胸痹气滞证",
+        "expected_formula": "橘枳姜汤",
+        "key_symptoms": [
+          "胸胁胀满",
+          "气塞短气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180222705069454cHWzLzQQ)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-053",
+      "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "阳虚水停证",
+        "expected_formula": "茯苓甘草汤",
+        "key_symptoms": [
+          "四肢厥冷",
+          "心下悸",
+          "小便不利"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 202606081802238491480143UCN68zB)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-111",
+      "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚惊狂证",
+        "expected_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+        "key_symptoms": [
+          "伤寒脉浮",
+          "医以火迫劫之",
+          "亡阳",
+          "必惊狂",
+          "卧起不安"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180227926082002DXM1f8sr)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-091",
+      "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+      "gold": {
+        "channel": "厥阴病",
+        "expected_syndrome": "转筋证",
+        "expected_formula": "鸡屎白散",
+        "key_symptoms": [
+          "转筋之为病",
+          "其人臂脚直",
+          "脉上下行",
+          "微弦"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 202606081802329094843456RlKBdyO)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-168",
+      "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+      "gold": {
+        "channel": "太阴病",
+        "expected_syndrome": "肠间水气证",
+        "expected_formula": "己椒苈黄丸",
+        "key_symptoms": [
+          "腹满",
+          "口舌干燥",
+          "肠间有水气"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180233597208510OIY2FfXz)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-102",
+      "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "血证",
+        "expected_formula": "泻心汤",
+        "key_symptoms": [
+          "惊悸吐血",
+          "胸满",
+          "目睛晕黄"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180237674993275FN0Ray7t)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-185",
+      "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+      "gold": {
+        "channel": "少阳病",
+        "expected_syndrome": "少阳呕吐证",
+        "expected_formula": "小柴胡汤",
+        "key_symptoms": [
+          "呕而发热",
+          "小柴胡汤主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180242736843319c30fgIoA)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-064",
+      "vignette": "患者支饮不得息，为求中医诊治而来。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "支饮证",
+        "expected_formula": "葶苈大枣泻肺汤",
+        "key_symptoms": [
+          "支饮不得息"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180243348844202aOwNDisx)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-192",
+      "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "阳明热盛津伤证",
+        "expected_formula": "白虎加人参汤",
+        "key_symptoms": [
+          "服桂枝汤",
+          "大汗出后",
+          "大烦渴不解",
+          "脉洪大"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 202606081802488212937725zurkDJg)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-090",
+      "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+      "gold": {
+        "channel": "阳明病",
+        "expected_syndrome": "浸淫疮证",
+        "expected_formula": "黄连粉",
+        "key_symptoms": [
+          "浸淫疮",
+          "黄连粉主之"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180255183481423omnefuQN)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-110",
+      "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚烦躁证",
+        "expected_formula": "桂枝甘草龙骨牡蛎汤",
+        "key_symptoms": [
+          "火逆下之",
+          "因烧针烦躁者"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180302333743591eM0sk8Kq)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-174",
+      "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "趺蹶证",
+        "expected_formula": "桂枝汤",
+        "key_symptoms": [
+          "趺蹶",
+          "但能前不能却"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 20260608180300207929091xH9pDP5t)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    },
+    {
+      "case_id": "TCM-008",
+      "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+      "gold": {
+        "channel": "太阳病",
+        "expected_syndrome": "心阳虚心悸证",
+        "expected_formula": "桂枝甘草汤",
+        "key_symptoms": [
+          "发汗过多",
+          "其人叉手自冒心",
+          "心下悸",
+          "欲得按"
+        ],
+        "explanation": ""
+      },
+      "output": "[ERROR] Error code: 403 - {'error': {'message': 'chat pre-consumed quota failed, user quota: ＄0.017182, need quota: ＄0.018384 (request id: 202606081803061405846482eLa8XBI)', 'type': 'new_api_error', 'param': '', 'code': 'local:insufficient_quota'}}"
+    }
+  ]
+}

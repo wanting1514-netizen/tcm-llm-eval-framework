@@ -1,0 +1,4808 @@
+{
+  "deepseek-v4-flash": {
+    "raw_outputs": [
+      {
+        "case_id": "TCM-010",
+        "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '00601ed6-c341-452a-a18d-856d567f8cb5'}}",
+        "gold": {
+          "case_id": "TCM-010",
+          "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+          "expected_syndrome": "营血不足证",
+          "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+          "key_symptoms": [
+            "发汗后",
+            "身疼痛",
+            "脉沉迟"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "发汗后，身疼痛，脉沉迟"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '09d33b00-495f-4f5f-b6f6-f734daf6a7a5'}}",
+        "gold": {
+          "case_id": "TCM-172",
+          "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+          "expected_syndrome": "呕吐证",
+          "expected_formula": "小半夏汤",
+          "key_symptoms": [
+            "诸呕吐",
+            "谷不得下者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "诸呕吐，谷不得下者"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '5343e83b-d8d3-4405-ac5a-354bacb166f8'}}",
+        "gold": {
+          "case_id": "TCM-130",
+          "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝加葛根汤",
+          "key_symptoms": [
+            "发热恶寒",
+            "有汗",
+            "项背强几几"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热恶寒，有汗，项背强几几"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'a332d090-f736-484c-b9ab-7d14429e0693'}}",
+        "gold": {
+          "case_id": "TCM-009",
+          "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚烦躁证",
+          "expected_formula": "干姜附子汤",
+          "key_symptoms": [
+            "昼日烦躁不得眠",
+            "夜而安静",
+            "脉沉微"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "昼日烦躁不得眠，夜而安静，脉沉微"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '82276342-589e-413e-8d67-dfb53e025930'}}",
+        "gold": {
+          "case_id": "TCM-095",
+          "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+          "expected_syndrome": "气滞便秘证",
+          "expected_formula": "厚朴三物汤",
+          "key_symptoms": [
+            "痛而闭",
+            "腹满不减"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "痛而闭，腹满不减"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9a8523c2-073f-419b-9bee-d739763878d2'}}",
+        "gold": {
+          "case_id": "TCM-153",
+          "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+          "expected_syndrome": "太阴虚寒证",
+          "expected_formula": "理中汤",
+          "key_symptoms": [
+            "腹满时痛",
+            "食不下",
+            "自利不渴",
+            "呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "腹满时痛，食不下，自利不渴，呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c4415fdf-c526-47ca-a13a-e46d9326dfb3'}}",
+        "gold": {
+          "case_id": "TCM-076",
+          "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+          "expected_syndrome": "水饮凌心证",
+          "expected_formula": "半夏麻黄丸",
+          "key_symptoms": [
+            "心下悸",
+            "半夏麻黄丸主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下悸，半夏麻黄丸主之"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e7c4fc7e-2978-46fd-8ddb-125bcd6a567f'}}",
+        "gold": {
+          "case_id": "TCM-015",
+          "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+          "expected_syndrome": "火逆证",
+          "expected_formula": "栀子豉汤",
+          "key_symptoms": [
+            "脉浮热甚",
+            "反灸之",
+            "此为实",
+            "实以虚治",
+            "因火而动",
+            "必咽燥吐血"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4003674a-8802-47d7-a263-123aafa69d13'}}",
+        "gold": {
+          "case_id": "TCM-069",
+          "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+          "expected_syndrome": "远血证",
+          "expected_formula": "黄土汤",
+          "key_symptoms": [
+            "下血",
+            "先便后血",
+            "血色暗"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先便后血，血色暗"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '54a2e505-bc1a-4279-9afd-64150fce6f61'}}",
+        "gold": {
+          "case_id": "TCM-084",
+          "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+          "expected_syndrome": "胃反证",
+          "expected_formula": "大半夏汤",
+          "key_symptoms": [
+            "胃反呕吐者",
+            "大半夏汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "胃反呕吐者，大半夏汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '71c07ac1-8fc6-42eb-b0ad-4ae120367c39'}}",
+        "gold": {
+          "case_id": "TCM-186",
+          "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+          "expected_syndrome": "厥阴呕逆证",
+          "expected_formula": "四逆汤",
+          "key_symptoms": [
+            "呕而脉弱",
+            "小便复利",
+            "身有微热",
+            "见厥者难治"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "呕而脉弱，小便复利，身有微热，见厥者难治"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '54d6bb69-16f0-4f24-8a9f-0046e660832c'}}",
+        "gold": {
+          "case_id": "TCM-109",
+          "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+          "expected_syndrome": "邪热壅肺证",
+          "expected_formula": "麻黄杏仁甘草石膏汤",
+          "key_symptoms": [
+            "下后不可更行桂枝汤",
+            "若汗出而喘",
+            "无大热者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下后不可更行桂枝汤，若汗出而喘，无大热者"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1d528e71-3620-45f1-8b63-ba3a6cfb1c6d'}}",
+        "gold": {
+          "case_id": "TCM-117",
+          "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+          "expected_syndrome": "少阴咽疮证",
+          "expected_formula": "苦酒汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中伤",
+            "生疮",
+            "不能语言",
+            "声不出"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中伤，生疮，不能语言，声不出"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f2f8bc0b-ff03-4f72-9948-f0c6c7751cf8'}}",
+        "gold": {
+          "case_id": "TCM-184",
+          "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+          "expected_syndrome": "湿热下利证",
+          "expected_formula": "白头翁汤",
+          "key_symptoms": [
+            "热利下重",
+            "腹痛",
+            "里急后重"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "热利下重，腹痛，里急后重"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1003cc5b-3224-4970-82c4-40911c17575a'}}",
+        "gold": {
+          "case_id": "TCM-177",
+          "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+          "expected_syndrome": "虚寒黄疸证",
+          "expected_formula": "小建中汤",
+          "key_symptoms": [
+            "黄疸病",
+            "小便色不变",
+            "欲自利",
+            "腹满而喘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "黄疸病，小便色不变，欲自利，腹满而喘"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '30767004-fbe0-4cd0-985e-8caa6eb589b9'}}",
+        "gold": {
+          "case_id": "TCM-014",
+          "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛重证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "少阴病",
+            "二三日不已",
+            "至四五日",
+            "腹痛",
+            "小便不利",
+            "四肢沉重疼痛"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "vignette": "腹满大实痛，便秘，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'abacd05b-b55f-4923-a33e-23e76e283c26'}}",
+        "gold": {
+          "case_id": "TCM-042",
+          "vignette": "腹满大实痛，便秘，患者来诊求治。",
+          "expected_syndrome": "太阴兼实证",
+          "expected_formula": "桂枝加大黄汤",
+          "key_symptoms": [
+            "腹满大实痛",
+            "便秘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "腹满大实痛，便秘"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4fcfe907-16e0-4476-82c5-2c941653da89'}}",
+        "gold": {
+          "case_id": "TCM-100",
+          "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+          "expected_syndrome": "气分水饮证",
+          "expected_formula": "桂枝去芍药加麻黄细辛附子汤",
+          "key_symptoms": [
+            "气分",
+            "心下坚",
+            "大如盘",
+            "边如旋杯"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "气分，心下坚，大如盘，边如旋杯"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '118e24f8-056b-4156-8a98-4eff098b0c13'}}",
+        "gold": {
+          "case_id": "TCM-057",
+          "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+          "expected_syndrome": "胸痹证",
+          "expected_formula": "瓜蒌薤白白酒汤",
+          "key_symptoms": [
+            "胸痹",
+            "喘息咳唾",
+            "胸背痛",
+            "短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "胸痹，喘息咳唾，胸背痛，短气"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ee662fb0-103a-45e0-89ee-9683c5ec2ea9'}}",
+        "gold": {
+          "case_id": "TCM-160",
+          "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+          "expected_syndrome": "厥阴血虚寒凝证",
+          "expected_formula": "当归四逆汤",
+          "key_symptoms": [
+            "手足厥寒",
+            "脉细欲绝"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "手足厥寒，脉细欲绝"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3464e6a5-10e3-4146-9749-f1f1d0923247'}}",
+        "gold": {
+          "case_id": "TCM-050",
+          "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+          "expected_syndrome": "厥阴头痛证",
+          "expected_formula": "吴茱萸汤",
+          "key_symptoms": [
+            "干呕吐涎沫",
+            "头痛吴茱萸汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "干呕吐涎沫，头痛吴茱萸汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6c60e033-2622-42d6-a3d1-f1dc049c947c'}}",
+        "gold": {
+          "case_id": "TCM-030",
+          "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+          "expected_syndrome": "阳明腑实轻证",
+          "expected_formula": "小承气汤",
+          "key_symptoms": [
+            "潮热",
+            "大便硬",
+            "腹满",
+            "能食",
+            "放屁"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "easy",
+          "raw_symptoms": "潮热，大便硬，腹满，能食，放屁"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '41dca604-0611-4d31-be11-894bfe8a5054'}}",
+        "gold": {
+          "case_id": "TCM-134",
+          "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "发汗后",
+            "汗出不解",
+            "仍发热",
+            "心下悸",
+            "头眩",
+            "身瞤动"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'bbaef763-50b7-4fca-a0d9-6674afb3132d'}}",
+        "gold": {
+          "case_id": "TCM-137",
+          "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+          "expected_syndrome": "寒热错杂痞证",
+          "expected_formula": "半夏泻心汤",
+          "key_symptoms": [
+            "下利",
+            "肠鸣",
+            "心下痞硬",
+            "干呕"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下利，肠鸣，心下痞硬，干呕"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '60745f05-f3af-47f6-bddd-8e8ca1e6257c'}}",
+        "gold": {
+          "case_id": "TCM-125",
+          "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+          "expected_syndrome": "下焦滑脱证",
+          "expected_formula": "赤石脂禹余粮汤",
+          "key_symptoms": [
+            "伤寒服汤药",
+            "下利不止",
+            "心下痞硬",
+            "服泻心汤已",
+            "复以他药下之",
+            "利不止"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒服汤药，下利不止，心下痞硬，服泻心汤已，复以他药下之，利不止"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2e06064c-75fd-457d-90d7-2cf94a3df284'}}",
+        "gold": {
+          "case_id": "TCM-087",
+          "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+          "expected_syndrome": "肠痈初起证",
+          "expected_formula": "大黄牡丹汤",
+          "key_symptoms": [
+            "肠痈",
+            "少腹肿痞",
+            "按之即痛如淋",
+            "小便自调"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "肠痈，少腹肿痞，按之即痛如淋，小便自调"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f4263114-6f10-437e-8694-59995e75cbca'}}",
+        "gold": {
+          "case_id": "TCM-118",
+          "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+          "expected_syndrome": "少阴咽痛寒证",
+          "expected_formula": "半夏散及汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中痛",
+            "半夏散及汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中痛，半夏散及汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'b4437d21-3b17-4964-b41e-1ee3864fe6ca'}}",
+        "gold": {
+          "case_id": "TCM-070",
+          "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+          "expected_syndrome": "近血证",
+          "expected_formula": "赤小豆当归散",
+          "key_symptoms": [
+            "下血",
+            "先血后便",
+            "血色鲜红"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先血后便，血色鲜红"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1394a921-8a2f-442d-9908-6862c7a1e364'}}",
+        "gold": {
+          "case_id": "TCM-129",
+          "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "发热",
+            "恶风",
+            "汗出",
+            "脉浮缓",
+            "鼻塞"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热，恶风，汗出，脉浮缓，鼻塞"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ac8c478b-12f2-46e2-90f3-abd8bbc81399'}}",
+        "gold": {
+          "case_id": "TCM-018",
+          "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞硬",
+            "噫气不除",
+            "反胃呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞硬，噫气不除，反胃呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '034caf49-54ec-4290-97f1-1f183b1cc233'}}",
+        "gold": {
+          "case_id": "TCM-136",
+          "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞满",
+            "噫气不除",
+            "反胃"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞满，噫气不除，反胃"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd6f1638c-cbe4-44bb-b54a-e8dcf0034aae'}}",
+        "gold": {
+          "case_id": "TCM-101",
+          "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+          "expected_syndrome": "水饮停聚证",
+          "expected_formula": "枳术汤",
+          "key_symptoms": [
+            "心下坚",
+            "大如盘",
+            "边如旋盘",
+            "水饮所作"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下坚，大如盘，边如旋盘，水饮所作"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3ecc2522-befc-418d-9b94-9aecc9120835'}}",
+        "gold": {
+          "case_id": "TCM-082",
+          "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+          "expected_syndrome": "水饮停肠证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口干舌燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口干舌燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '625a5128-8e6e-4ccd-9299-7cd6cc4f34e9'}}",
+        "gold": {
+          "case_id": "TCM-131",
+          "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+          "expected_syndrome": "心阳虚证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗后",
+            "心下悸",
+            "喜按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗后，心下悸，喜按"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3fa1021e-187b-460f-bd7f-fd7690f28243'}}",
+        "gold": {
+          "case_id": "TCM-047",
+          "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阴兼表证",
+          "expected_formula": "麻黄附子细辛汤",
+          "key_symptoms": [
+            "少阴病",
+            "始得之",
+            "反发热",
+            "脉沉"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，始得之，反发热，脉沉"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9a76e7fd-529b-4569-8e3f-987c98f5183f'}}",
+        "gold": {
+          "case_id": "TCM-039",
+          "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阳烦惊证",
+          "expected_formula": "柴胡加龙骨牡蛎汤",
+          "key_symptoms": [
+            "伤寒八九日",
+            "下之",
+            "胸满烦惊",
+            "小便不利",
+            "谵语",
+            "一身尽重",
+            "不可转侧"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'de577d0c-ac45-4f05-aef2-9409b254eae5'}}",
+        "gold": {
+          "case_id": "TCM-035",
+          "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+          "expected_syndrome": "太阳少阳并病",
+          "expected_formula": "柴胡桂枝汤",
+          "key_symptoms": [
+            "发热微恶寒",
+            "肢节烦痛",
+            "微呕",
+            "心下支结"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳/太阳",
+          "difficulty": "medium",
+          "raw_symptoms": "发热微恶寒，肢节烦痛，微呕，心下支结"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '09f97bae-c537-4422-9004-c51564b26dc6'}}",
+        "gold": {
+          "case_id": "TCM-059",
+          "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+          "expected_syndrome": "胸痹气滞证",
+          "expected_formula": "橘枳姜汤",
+          "key_symptoms": [
+            "胸胁胀满",
+            "气塞短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "胸胁胀满，气塞短气"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '52500694-6134-4cdc-b00d-3b0d72875627'}}",
+        "gold": {
+          "case_id": "TCM-053",
+          "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+          "expected_syndrome": "阳虚水停证",
+          "expected_formula": "茯苓甘草汤",
+          "key_symptoms": [
+            "四肢厥冷",
+            "心下悸",
+            "小便不利"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "四肢厥冷，心下悸，小便不利"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '14843e19-a8bc-4ca9-ab90-249a327d9bb2'}}",
+        "gold": {
+          "case_id": "TCM-111",
+          "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+          "expected_syndrome": "心阳虚惊狂证",
+          "expected_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+          "key_symptoms": [
+            "伤寒脉浮",
+            "医以火迫劫之",
+            "亡阳",
+            "必惊狂",
+            "卧起不安"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'be7dd2a2-02f1-4ff9-911e-a1b2c9e8f8c7'}}",
+        "gold": {
+          "case_id": "TCM-091",
+          "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+          "expected_syndrome": "转筋证",
+          "expected_formula": "鸡屎白散",
+          "key_symptoms": [
+            "转筋之为病",
+            "其人臂脚直",
+            "脉上下行",
+            "微弦"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "转筋之为病，其人臂脚直，脉上下行，微弦"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c84dcb5d-03ae-48e1-a4c6-69cbd8c27af6'}}",
+        "gold": {
+          "case_id": "TCM-168",
+          "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+          "expected_syndrome": "肠间水气证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口舌干燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口舌干燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'a704a4bb-a1ad-426e-b7bf-189fb36c9134'}}",
+        "gold": {
+          "case_id": "TCM-102",
+          "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+          "expected_syndrome": "血证",
+          "expected_formula": "泻心汤",
+          "key_symptoms": [
+            "惊悸吐血",
+            "胸满",
+            "目睛晕黄"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "惊悸吐血，胸满，目睛晕黄"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'b56fda03-adc5-458d-8eaf-655a0c996a64'}}",
+        "gold": {
+          "case_id": "TCM-185",
+          "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+          "expected_syndrome": "少阳呕吐证",
+          "expected_formula": "小柴胡汤",
+          "key_symptoms": [
+            "呕而发热",
+            "小柴胡汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "呕而发热，小柴胡汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "vignette": "患者支饮不得息，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2297cfcd-a7f7-4fcb-903f-b484cdeec5f8'}}",
+        "gold": {
+          "case_id": "TCM-064",
+          "vignette": "患者支饮不得息，为求中医诊治而来。",
+          "expected_syndrome": "支饮证",
+          "expected_formula": "葶苈大枣泻肺汤",
+          "key_symptoms": [
+            "支饮不得息"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "支饮不得息"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f85550fd-7606-4df6-9c08-b95bc0c246aa'}}",
+        "gold": {
+          "case_id": "TCM-192",
+          "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳明热盛津伤证",
+          "expected_formula": "白虎加人参汤",
+          "key_symptoms": [
+            "服桂枝汤",
+            "大汗出后",
+            "大烦渴不解",
+            "脉洪大"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "服桂枝汤，大汗出后，大烦渴不解，脉洪大"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4e0841f3-f61f-47a0-9fb2-bb0b9553c4d3'}}",
+        "gold": {
+          "case_id": "TCM-090",
+          "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "浸淫疮证",
+          "expected_formula": "黄连粉",
+          "key_symptoms": [
+            "浸淫疮",
+            "黄连粉主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "浸淫疮，黄连粉主之"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f730ad51-744d-4174-a8b5-16ca57cb96c9'}}",
+        "gold": {
+          "case_id": "TCM-110",
+          "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+          "expected_syndrome": "心阳虚烦躁证",
+          "expected_formula": "桂枝甘草龙骨牡蛎汤",
+          "key_symptoms": [
+            "火逆下之",
+            "因烧针烦躁者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "火逆下之，因烧针烦躁者"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c152ec92-e99b-41cc-8ebb-86748e313f75'}}",
+        "gold": {
+          "case_id": "TCM-174",
+          "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+          "expected_syndrome": "趺蹶证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "趺蹶",
+            "但能前不能却"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "趺蹶，但能前不能却"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1caa06de-4815-4c03-a44e-9bffcb118f75'}}",
+        "gold": {
+          "case_id": "TCM-008",
+          "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+          "expected_syndrome": "心阳虚心悸证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗过多",
+            "其人叉手自冒心",
+            "心下悸",
+            "欲得按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗过多，其人叉手自冒心，心下悸，欲得按"
+        }
+      }
+    ],
+    "enhanced_scores": [
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-010"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-172"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-130"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-009"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-095"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-153"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-076"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-015"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-069"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-084"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-186"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-109"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-117"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-184"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-177"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-014"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-042"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-100"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-057"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-160"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-050"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-030"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-134"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-137"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-125"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-087"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-118"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-070"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-129"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-018"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-136"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-101"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-082"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-131"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-047"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-039"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-035"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-059"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-053"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-111"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-091"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-168"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-102"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-185"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-064"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-192"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-090"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-110"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-174"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-008"
+      }
+    ],
+    "summary": {
+      "n_cases": 50,
+      "d1_mean": 0.0,
+      "d1_std": 0.0,
+      "d2_mean": 0.0,
+      "d2_std": 0.0,
+      "d3_mean": 0.3,
+      "d3_std": 0.0,
+      "d4_mean": 0.0,
+      "d4_std": 0.0,
+      "d5_mean": 0.0,
+      "d5_std": 0.0,
+      "d6_mean": 0.0,
+      "d6_std": 0.0,
+      "cot_faithfulness_mean": 0.3,
+      "cot_faithfulness_std": 0.0,
+      "cot_completeness_mean": 0.3,
+      "cot_completeness_std": 0.0,
+      "overall_score": 0.05,
+      "overall_std": 0.0,
+      "tcm_specific_score": 0.0,
+      "cot_composite": 0.3
+    }
+  },
+  "glm-5.1": {
+    "raw_outputs": [
+      {
+        "case_id": "TCM-010",
+        "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3f162a55-5665-43af-809f-d2824e86f754'}}",
+        "gold": {
+          "case_id": "TCM-010",
+          "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+          "expected_syndrome": "营血不足证",
+          "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+          "key_symptoms": [
+            "发汗后",
+            "身疼痛",
+            "脉沉迟"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "发汗后，身疼痛，脉沉迟"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6a66b55c-da8b-4e7e-9167-6a2c01291d37'}}",
+        "gold": {
+          "case_id": "TCM-172",
+          "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+          "expected_syndrome": "呕吐证",
+          "expected_formula": "小半夏汤",
+          "key_symptoms": [
+            "诸呕吐",
+            "谷不得下者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "诸呕吐，谷不得下者"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'da0bfd0f-0a51-472d-8be8-864d30ed6b25'}}",
+        "gold": {
+          "case_id": "TCM-130",
+          "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝加葛根汤",
+          "key_symptoms": [
+            "发热恶寒",
+            "有汗",
+            "项背强几几"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热恶寒，有汗，项背强几几"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f1e29cfd-6fc5-48bf-ba23-3b0b3fba8922'}}",
+        "gold": {
+          "case_id": "TCM-009",
+          "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚烦躁证",
+          "expected_formula": "干姜附子汤",
+          "key_symptoms": [
+            "昼日烦躁不得眠",
+            "夜而安静",
+            "脉沉微"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "昼日烦躁不得眠，夜而安静，脉沉微"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7bb01ad4-2598-49bc-af27-e70953fcdbc0'}}",
+        "gold": {
+          "case_id": "TCM-095",
+          "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+          "expected_syndrome": "气滞便秘证",
+          "expected_formula": "厚朴三物汤",
+          "key_symptoms": [
+            "痛而闭",
+            "腹满不减"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "痛而闭，腹满不减"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0c25d1ff-0ff8-4b37-a946-fe8431b35127'}}",
+        "gold": {
+          "case_id": "TCM-153",
+          "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+          "expected_syndrome": "太阴虚寒证",
+          "expected_formula": "理中汤",
+          "key_symptoms": [
+            "腹满时痛",
+            "食不下",
+            "自利不渴",
+            "呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "腹满时痛，食不下，自利不渴，呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8277f9c2-cf70-48cb-a2ed-807ddf0a5088'}}",
+        "gold": {
+          "case_id": "TCM-076",
+          "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+          "expected_syndrome": "水饮凌心证",
+          "expected_formula": "半夏麻黄丸",
+          "key_symptoms": [
+            "心下悸",
+            "半夏麻黄丸主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下悸，半夏麻黄丸主之"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '276aae63-8b44-4b43-9406-905d7d7ada08'}}",
+        "gold": {
+          "case_id": "TCM-015",
+          "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+          "expected_syndrome": "火逆证",
+          "expected_formula": "栀子豉汤",
+          "key_symptoms": [
+            "脉浮热甚",
+            "反灸之",
+            "此为实",
+            "实以虚治",
+            "因火而动",
+            "必咽燥吐血"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '55cc8846-e732-421c-904f-8f2ad49c6813'}}",
+        "gold": {
+          "case_id": "TCM-069",
+          "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+          "expected_syndrome": "远血证",
+          "expected_formula": "黄土汤",
+          "key_symptoms": [
+            "下血",
+            "先便后血",
+            "血色暗"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先便后血，血色暗"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f4151d64-81b2-4e66-bd17-e6915b6b8f4b'}}",
+        "gold": {
+          "case_id": "TCM-084",
+          "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+          "expected_syndrome": "胃反证",
+          "expected_formula": "大半夏汤",
+          "key_symptoms": [
+            "胃反呕吐者",
+            "大半夏汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "胃反呕吐者，大半夏汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4d5f6e97-9d02-4958-8250-b71c7a9555cc'}}",
+        "gold": {
+          "case_id": "TCM-186",
+          "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+          "expected_syndrome": "厥阴呕逆证",
+          "expected_formula": "四逆汤",
+          "key_symptoms": [
+            "呕而脉弱",
+            "小便复利",
+            "身有微热",
+            "见厥者难治"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "呕而脉弱，小便复利，身有微热，见厥者难治"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '25a20dc8-bd24-4c5b-b429-2f381fa796e2'}}",
+        "gold": {
+          "case_id": "TCM-109",
+          "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+          "expected_syndrome": "邪热壅肺证",
+          "expected_formula": "麻黄杏仁甘草石膏汤",
+          "key_symptoms": [
+            "下后不可更行桂枝汤",
+            "若汗出而喘",
+            "无大热者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下后不可更行桂枝汤，若汗出而喘，无大热者"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7166190e-fb73-41d1-90a1-2effaac591c8'}}",
+        "gold": {
+          "case_id": "TCM-117",
+          "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+          "expected_syndrome": "少阴咽疮证",
+          "expected_formula": "苦酒汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中伤",
+            "生疮",
+            "不能语言",
+            "声不出"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中伤，生疮，不能语言，声不出"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f649044c-2e23-48d7-96a3-b55b55f5cef3'}}",
+        "gold": {
+          "case_id": "TCM-184",
+          "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+          "expected_syndrome": "湿热下利证",
+          "expected_formula": "白头翁汤",
+          "key_symptoms": [
+            "热利下重",
+            "腹痛",
+            "里急后重"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "热利下重，腹痛，里急后重"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7623fd16-88bd-409c-ab56-4bbdc7d69e8d'}}",
+        "gold": {
+          "case_id": "TCM-177",
+          "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+          "expected_syndrome": "虚寒黄疸证",
+          "expected_formula": "小建中汤",
+          "key_symptoms": [
+            "黄疸病",
+            "小便色不变",
+            "欲自利",
+            "腹满而喘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "黄疸病，小便色不变，欲自利，腹满而喘"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'b9b7baf0-da7a-4aaa-a565-fd4c2bf0ad9c'}}",
+        "gold": {
+          "case_id": "TCM-014",
+          "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛重证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "少阴病",
+            "二三日不已",
+            "至四五日",
+            "腹痛",
+            "小便不利",
+            "四肢沉重疼痛"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "vignette": "腹满大实痛，便秘，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd1f5a2c8-adf6-42a7-a91b-451df014b959'}}",
+        "gold": {
+          "case_id": "TCM-042",
+          "vignette": "腹满大实痛，便秘，患者来诊求治。",
+          "expected_syndrome": "太阴兼实证",
+          "expected_formula": "桂枝加大黄汤",
+          "key_symptoms": [
+            "腹满大实痛",
+            "便秘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "腹满大实痛，便秘"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2399abc7-9b13-43e6-acd3-831566f9c3a7'}}",
+        "gold": {
+          "case_id": "TCM-100",
+          "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+          "expected_syndrome": "气分水饮证",
+          "expected_formula": "桂枝去芍药加麻黄细辛附子汤",
+          "key_symptoms": [
+            "气分",
+            "心下坚",
+            "大如盘",
+            "边如旋杯"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "气分，心下坚，大如盘，边如旋杯"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4a743e1c-aa9d-4373-9f73-8d00d2bcd740'}}",
+        "gold": {
+          "case_id": "TCM-057",
+          "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+          "expected_syndrome": "胸痹证",
+          "expected_formula": "瓜蒌薤白白酒汤",
+          "key_symptoms": [
+            "胸痹",
+            "喘息咳唾",
+            "胸背痛",
+            "短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "胸痹，喘息咳唾，胸背痛，短气"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '81b581a8-bc6b-4d11-b99d-f91d69887a1f'}}",
+        "gold": {
+          "case_id": "TCM-160",
+          "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+          "expected_syndrome": "厥阴血虚寒凝证",
+          "expected_formula": "当归四逆汤",
+          "key_symptoms": [
+            "手足厥寒",
+            "脉细欲绝"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "手足厥寒，脉细欲绝"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd4e72209-1b5e-4fdf-911e-7b3306a7d55c'}}",
+        "gold": {
+          "case_id": "TCM-050",
+          "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+          "expected_syndrome": "厥阴头痛证",
+          "expected_formula": "吴茱萸汤",
+          "key_symptoms": [
+            "干呕吐涎沫",
+            "头痛吴茱萸汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "干呕吐涎沫，头痛吴茱萸汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '251fbb35-2fa6-48ba-9fcd-797ba640d263'}}",
+        "gold": {
+          "case_id": "TCM-030",
+          "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+          "expected_syndrome": "阳明腑实轻证",
+          "expected_formula": "小承气汤",
+          "key_symptoms": [
+            "潮热",
+            "大便硬",
+            "腹满",
+            "能食",
+            "放屁"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "easy",
+          "raw_symptoms": "潮热，大便硬，腹满，能食，放屁"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '995eae0a-b490-4dde-ba61-8d86b893f204'}}",
+        "gold": {
+          "case_id": "TCM-134",
+          "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "发汗后",
+            "汗出不解",
+            "仍发热",
+            "心下悸",
+            "头眩",
+            "身瞤动"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6f69ca78-d840-4f90-990f-810dbbb534ce'}}",
+        "gold": {
+          "case_id": "TCM-137",
+          "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+          "expected_syndrome": "寒热错杂痞证",
+          "expected_formula": "半夏泻心汤",
+          "key_symptoms": [
+            "下利",
+            "肠鸣",
+            "心下痞硬",
+            "干呕"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下利，肠鸣，心下痞硬，干呕"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0886b465-20b5-4a85-b304-df8bfd4d33f6'}}",
+        "gold": {
+          "case_id": "TCM-125",
+          "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+          "expected_syndrome": "下焦滑脱证",
+          "expected_formula": "赤石脂禹余粮汤",
+          "key_symptoms": [
+            "伤寒服汤药",
+            "下利不止",
+            "心下痞硬",
+            "服泻心汤已",
+            "复以他药下之",
+            "利不止"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒服汤药，下利不止，心下痞硬，服泻心汤已，复以他药下之，利不止"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '5ea72544-68aa-4c81-8817-92d83efb551e'}}",
+        "gold": {
+          "case_id": "TCM-087",
+          "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+          "expected_syndrome": "肠痈初起证",
+          "expected_formula": "大黄牡丹汤",
+          "key_symptoms": [
+            "肠痈",
+            "少腹肿痞",
+            "按之即痛如淋",
+            "小便自调"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "肠痈，少腹肿痞，按之即痛如淋，小便自调"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ac7dfb78-d54e-47bf-9646-dbe20620c799'}}",
+        "gold": {
+          "case_id": "TCM-118",
+          "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+          "expected_syndrome": "少阴咽痛寒证",
+          "expected_formula": "半夏散及汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中痛",
+            "半夏散及汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中痛，半夏散及汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '63f4539e-bb8d-4294-9f78-403d4421b4f4'}}",
+        "gold": {
+          "case_id": "TCM-070",
+          "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+          "expected_syndrome": "近血证",
+          "expected_formula": "赤小豆当归散",
+          "key_symptoms": [
+            "下血",
+            "先血后便",
+            "血色鲜红"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先血后便，血色鲜红"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ea1afe70-5427-4125-9f48-42d18cc3acd7'}}",
+        "gold": {
+          "case_id": "TCM-129",
+          "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "发热",
+            "恶风",
+            "汗出",
+            "脉浮缓",
+            "鼻塞"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热，恶风，汗出，脉浮缓，鼻塞"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7180992e-a500-46a7-9400-10fcf1a9a68e'}}",
+        "gold": {
+          "case_id": "TCM-018",
+          "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞硬",
+            "噫气不除",
+            "反胃呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞硬，噫气不除，反胃呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7697310a-6f14-444d-aaec-592d4f9e5e2e'}}",
+        "gold": {
+          "case_id": "TCM-136",
+          "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞满",
+            "噫气不除",
+            "反胃"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞满，噫气不除，反胃"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'aad63560-a5cc-4212-9044-f7bd84dce7d7'}}",
+        "gold": {
+          "case_id": "TCM-101",
+          "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+          "expected_syndrome": "水饮停聚证",
+          "expected_formula": "枳术汤",
+          "key_symptoms": [
+            "心下坚",
+            "大如盘",
+            "边如旋盘",
+            "水饮所作"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下坚，大如盘，边如旋盘，水饮所作"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ab82f714-6d81-40ff-85a3-463d4a0181e1'}}",
+        "gold": {
+          "case_id": "TCM-082",
+          "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+          "expected_syndrome": "水饮停肠证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口干舌燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口干舌燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7a9a5737-3503-4320-9c07-8e96b43e943f'}}",
+        "gold": {
+          "case_id": "TCM-131",
+          "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+          "expected_syndrome": "心阳虚证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗后",
+            "心下悸",
+            "喜按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗后，心下悸，喜按"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c2f7cd62-bb4e-4bd8-9e52-782314828a9c'}}",
+        "gold": {
+          "case_id": "TCM-047",
+          "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阴兼表证",
+          "expected_formula": "麻黄附子细辛汤",
+          "key_symptoms": [
+            "少阴病",
+            "始得之",
+            "反发热",
+            "脉沉"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，始得之，反发热，脉沉"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'dbbcfdd6-d2b5-48bf-86cb-72f0eb31729c'}}",
+        "gold": {
+          "case_id": "TCM-039",
+          "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阳烦惊证",
+          "expected_formula": "柴胡加龙骨牡蛎汤",
+          "key_symptoms": [
+            "伤寒八九日",
+            "下之",
+            "胸满烦惊",
+            "小便不利",
+            "谵语",
+            "一身尽重",
+            "不可转侧"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1d5c93f1-c43b-4972-a693-f8394cacce76'}}",
+        "gold": {
+          "case_id": "TCM-035",
+          "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+          "expected_syndrome": "太阳少阳并病",
+          "expected_formula": "柴胡桂枝汤",
+          "key_symptoms": [
+            "发热微恶寒",
+            "肢节烦痛",
+            "微呕",
+            "心下支结"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳/太阳",
+          "difficulty": "medium",
+          "raw_symptoms": "发热微恶寒，肢节烦痛，微呕，心下支结"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0f90fc38-ac03-4992-9fa5-b31330fe9739'}}",
+        "gold": {
+          "case_id": "TCM-059",
+          "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+          "expected_syndrome": "胸痹气滞证",
+          "expected_formula": "橘枳姜汤",
+          "key_symptoms": [
+            "胸胁胀满",
+            "气塞短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "胸胁胀满，气塞短气"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1450abc3-0893-4bf5-9a95-b722ec81373d'}}",
+        "gold": {
+          "case_id": "TCM-053",
+          "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+          "expected_syndrome": "阳虚水停证",
+          "expected_formula": "茯苓甘草汤",
+          "key_symptoms": [
+            "四肢厥冷",
+            "心下悸",
+            "小便不利"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "四肢厥冷，心下悸，小便不利"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '42101293-555e-41af-8ebb-3d681f28f865'}}",
+        "gold": {
+          "case_id": "TCM-111",
+          "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+          "expected_syndrome": "心阳虚惊狂证",
+          "expected_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+          "key_symptoms": [
+            "伤寒脉浮",
+            "医以火迫劫之",
+            "亡阳",
+            "必惊狂",
+            "卧起不安"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd4956cbf-5223-4afe-a2d5-99758f849b24'}}",
+        "gold": {
+          "case_id": "TCM-091",
+          "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+          "expected_syndrome": "转筋证",
+          "expected_formula": "鸡屎白散",
+          "key_symptoms": [
+            "转筋之为病",
+            "其人臂脚直",
+            "脉上下行",
+            "微弦"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "转筋之为病，其人臂脚直，脉上下行，微弦"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c2f76790-af3e-479c-8720-11efe4195172'}}",
+        "gold": {
+          "case_id": "TCM-168",
+          "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+          "expected_syndrome": "肠间水气证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口舌干燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口舌干燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e1fdc1f2-4776-4122-ad4a-f288f1f2583d'}}",
+        "gold": {
+          "case_id": "TCM-102",
+          "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+          "expected_syndrome": "血证",
+          "expected_formula": "泻心汤",
+          "key_symptoms": [
+            "惊悸吐血",
+            "胸满",
+            "目睛晕黄"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "惊悸吐血，胸满，目睛晕黄"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd6d74c90-9060-4b05-ba4c-9b21e6b3c2df'}}",
+        "gold": {
+          "case_id": "TCM-185",
+          "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+          "expected_syndrome": "少阳呕吐证",
+          "expected_formula": "小柴胡汤",
+          "key_symptoms": [
+            "呕而发热",
+            "小柴胡汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "呕而发热，小柴胡汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "vignette": "患者支饮不得息，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6312bee2-3a48-42b6-aef3-78656efb1663'}}",
+        "gold": {
+          "case_id": "TCM-064",
+          "vignette": "患者支饮不得息，为求中医诊治而来。",
+          "expected_syndrome": "支饮证",
+          "expected_formula": "葶苈大枣泻肺汤",
+          "key_symptoms": [
+            "支饮不得息"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "支饮不得息"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '241eb138-bbfd-4d66-8d2d-e81b69452f58'}}",
+        "gold": {
+          "case_id": "TCM-192",
+          "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳明热盛津伤证",
+          "expected_formula": "白虎加人参汤",
+          "key_symptoms": [
+            "服桂枝汤",
+            "大汗出后",
+            "大烦渴不解",
+            "脉洪大"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "服桂枝汤，大汗出后，大烦渴不解，脉洪大"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'a70eef5e-e15a-44fa-8bc1-b2603fda8fc5'}}",
+        "gold": {
+          "case_id": "TCM-090",
+          "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "浸淫疮证",
+          "expected_formula": "黄连粉",
+          "key_symptoms": [
+            "浸淫疮",
+            "黄连粉主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "浸淫疮，黄连粉主之"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2735e0b3-f560-4351-acc8-8065fe5c3801'}}",
+        "gold": {
+          "case_id": "TCM-110",
+          "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+          "expected_syndrome": "心阳虚烦躁证",
+          "expected_formula": "桂枝甘草龙骨牡蛎汤",
+          "key_symptoms": [
+            "火逆下之",
+            "因烧针烦躁者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "火逆下之，因烧针烦躁者"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '52c24f52-0251-4df5-a5b9-214873e0005f'}}",
+        "gold": {
+          "case_id": "TCM-174",
+          "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+          "expected_syndrome": "趺蹶证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "趺蹶",
+            "但能前不能却"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "趺蹶，但能前不能却"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '18756d7b-2a73-45da-bf24-143152aa0bf2'}}",
+        "gold": {
+          "case_id": "TCM-008",
+          "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+          "expected_syndrome": "心阳虚心悸证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗过多",
+            "其人叉手自冒心",
+            "心下悸",
+            "欲得按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗过多，其人叉手自冒心，心下悸，欲得按"
+        }
+      }
+    ],
+    "enhanced_scores": [
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-010"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-172"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-130"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-009"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-095"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-153"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-076"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-015"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-069"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-084"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-186"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-109"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-117"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-184"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-177"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-014"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-042"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-100"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-057"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-160"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-050"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-030"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-134"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-137"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-125"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-087"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-118"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-070"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-129"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-018"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-136"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-101"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-082"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-131"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-047"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-039"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-035"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-059"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-053"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-111"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-091"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-168"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-102"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-185"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-064"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-192"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-090"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-110"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-174"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-008"
+      }
+    ],
+    "summary": {
+      "n_cases": 50,
+      "d1_mean": 0.0,
+      "d1_std": 0.0,
+      "d2_mean": 0.0,
+      "d2_std": 0.0,
+      "d3_mean": 0.3,
+      "d3_std": 0.0,
+      "d4_mean": 0.0,
+      "d4_std": 0.0,
+      "d5_mean": 0.0,
+      "d5_std": 0.0,
+      "d6_mean": 0.0,
+      "d6_std": 0.0,
+      "cot_faithfulness_mean": 0.3,
+      "cot_faithfulness_std": 0.0,
+      "cot_completeness_mean": 0.3,
+      "cot_completeness_std": 0.0,
+      "overall_score": 0.05,
+      "overall_std": 0.0,
+      "tcm_specific_score": 0.0,
+      "cot_composite": 0.3
+    }
+  },
+  "kimi-k2.5": {
+    "raw_outputs": [
+      {
+        "case_id": "TCM-010",
+        "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'cc2c8fa8-aaee-4570-a0db-9e22a715e5ad'}}",
+        "gold": {
+          "case_id": "TCM-010",
+          "vignette": "发汗后，身疼痛，脉沉迟，患者来诊求治。",
+          "expected_syndrome": "营血不足证",
+          "expected_formula": "桂枝加芍药生姜各一两人参三两新加汤",
+          "key_symptoms": [
+            "发汗后",
+            "身疼痛",
+            "脉沉迟"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "发汗后，身疼痛，脉沉迟"
+        }
+      },
+      {
+        "case_id": "TCM-172",
+        "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '3a2dd067-18a3-4f61-8595-c7c098a4ac99'}}",
+        "gold": {
+          "case_id": "TCM-172",
+          "vignette": "一患者来诊，主诉：诸呕吐，谷不得下者。",
+          "expected_syndrome": "呕吐证",
+          "expected_formula": "小半夏汤",
+          "key_symptoms": [
+            "诸呕吐",
+            "谷不得下者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "诸呕吐，谷不得下者"
+        }
+      },
+      {
+        "case_id": "TCM-130",
+        "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'dee21cc6-f4eb-4324-a134-bfdef13c8b36'}}",
+        "gold": {
+          "case_id": "TCM-130",
+          "vignette": "患者，发热恶寒明显，有汗出，项背部僵硬不适几几。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝加葛根汤",
+          "key_symptoms": [
+            "发热恶寒",
+            "有汗",
+            "项背强几几"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热恶寒，有汗，项背强几几"
+        }
+      },
+      {
+        "case_id": "TCM-009",
+        "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f15dbeaf-6fe1-4046-a65c-65a3186fdecd'}}",
+        "gold": {
+          "case_id": "TCM-009",
+          "vignette": "患者，昼日烦躁不安不得眠，夜而安静，脉沉微。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚烦躁证",
+          "expected_formula": "干姜附子汤",
+          "key_symptoms": [
+            "昼日烦躁不得眠",
+            "夜而安静",
+            "脉沉微"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "昼日烦躁不得眠，夜而安静，脉沉微"
+        }
+      },
+      {
+        "case_id": "TCM-095",
+        "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4750476d-7a24-4b03-9d19-ce1030d9d9a5'}}",
+        "gold": {
+          "case_id": "TCM-095",
+          "vignette": "近日新感，痛而闭，腹满不减，自服西药不效，来诊。",
+          "expected_syndrome": "气滞便秘证",
+          "expected_formula": "厚朴三物汤",
+          "key_symptoms": [
+            "痛而闭",
+            "腹满不减"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "痛而闭，腹满不减"
+        }
+      },
+      {
+        "case_id": "TCM-153",
+        "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e49b1ca6-923e-47d6-9ca9-df70f1ba130b'}}",
+        "gold": {
+          "case_id": "TCM-153",
+          "vignette": "患者自述腹满时痛，食不下，自利不渴，呕吐，欲服中药调理。",
+          "expected_syndrome": "太阴虚寒证",
+          "expected_formula": "理中汤",
+          "key_symptoms": [
+            "腹满时痛",
+            "食不下",
+            "自利不渴",
+            "呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "easy",
+          "raw_symptoms": "腹满时痛，食不下，自利不渴，呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-076",
+        "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'fc79419f-fe17-4c9d-be12-c130c07ea725'}}",
+        "gold": {
+          "case_id": "TCM-076",
+          "vignette": "就诊患者自述心下悸，半夏麻黄丸主之。",
+          "expected_syndrome": "水饮凌心证",
+          "expected_formula": "半夏麻黄丸",
+          "key_symptoms": [
+            "心下悸",
+            "半夏麻黄丸主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下悸，半夏麻黄丸主之"
+        }
+      },
+      {
+        "case_id": "TCM-015",
+        "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '542a89a0-0f5a-4285-a6c8-e09d50317f7e'}}",
+        "gold": {
+          "case_id": "TCM-015",
+          "vignette": "就诊患者自述脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血。",
+          "expected_syndrome": "火逆证",
+          "expected_formula": "栀子豉汤",
+          "key_symptoms": [
+            "脉浮热甚",
+            "反灸之",
+            "此为实",
+            "实以虚治",
+            "因火而动",
+            "必咽燥吐血"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "脉浮热甚，反灸之，此为实，实以虚治，因火而动，必咽燥吐血"
+        }
+      },
+      {
+        "case_id": "TCM-069",
+        "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7fa846d1-1f86-4a96-8dcf-b484b09372b0'}}",
+        "gold": {
+          "case_id": "TCM-069",
+          "vignette": "患者下血，先便后血，血色暗，病已数日，特来求诊。",
+          "expected_syndrome": "远血证",
+          "expected_formula": "黄土汤",
+          "key_symptoms": [
+            "下血",
+            "先便后血",
+            "血色暗"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先便后血，血色暗"
+        }
+      },
+      {
+        "case_id": "TCM-084",
+        "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '506c9f12-1939-4a3e-9e72-7c3381a6b8a6'}}",
+        "gold": {
+          "case_id": "TCM-084",
+          "vignette": "患者近日出现胃反呕吐者，大半夏汤主之。来诊时神清，精神可。",
+          "expected_syndrome": "胃反证",
+          "expected_formula": "大半夏汤",
+          "key_symptoms": [
+            "胃反呕吐者",
+            "大半夏汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "胃反呕吐者，大半夏汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-186",
+        "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c4daa2c6-4f9d-4043-b88e-a162723ab323'}}",
+        "gold": {
+          "case_id": "TCM-186",
+          "vignette": "近日新感，呕而脉弱，小便复利，身有微热，见厥者难治，自服西药不效，来诊。",
+          "expected_syndrome": "厥阴呕逆证",
+          "expected_formula": "四逆汤",
+          "key_symptoms": [
+            "呕而脉弱",
+            "小便复利",
+            "身有微热",
+            "见厥者难治"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "呕而脉弱，小便复利，身有微热，见厥者难治"
+        }
+      },
+      {
+        "case_id": "TCM-109",
+        "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'db14a2cb-a646-495b-8142-6773ddf73b18'}}",
+        "gold": {
+          "case_id": "TCM-109",
+          "vignette": "患者下后不可更行桂枝汤，若汗出而气喘，无大热者，病已数日，特来求诊。",
+          "expected_syndrome": "邪热壅肺证",
+          "expected_formula": "麻黄杏仁甘草石膏汤",
+          "key_symptoms": [
+            "下后不可更行桂枝汤",
+            "若汗出而喘",
+            "无大热者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下后不可更行桂枝汤，若汗出而喘，无大热者"
+        }
+      },
+      {
+        "case_id": "TCM-117",
+        "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2ed89ed4-277d-4b8f-8952-38ad7d66c35e'}}",
+        "gold": {
+          "case_id": "TCM-117",
+          "vignette": "一患者来诊，主诉：少阴病，咽中伤，生疮，不能语言，声不出。",
+          "expected_syndrome": "少阴咽疮证",
+          "expected_formula": "苦酒汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中伤",
+            "生疮",
+            "不能语言",
+            "声不出"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中伤，生疮，不能语言，声不出"
+        }
+      },
+      {
+        "case_id": "TCM-184",
+        "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e757f668-6806-48e6-99a2-4c0fe783de80'}}",
+        "gold": {
+          "case_id": "TCM-184",
+          "vignette": "患者来诊，热利下重，腹痛，里急后重，伴精神不振。",
+          "expected_syndrome": "湿热下利证",
+          "expected_formula": "白头翁汤",
+          "key_symptoms": [
+            "热利下重",
+            "腹痛",
+            "里急后重"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "热利下重，腹痛，里急后重"
+        }
+      },
+      {
+        "case_id": "TCM-177",
+        "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9ee336e5-07a9-43bc-9275-a331d5cf5e4c'}}",
+        "gold": {
+          "case_id": "TCM-177",
+          "vignette": "患者自述黄疸病，小便色不变，欲自利，腹满而气喘，欲服中药调理。",
+          "expected_syndrome": "虚寒黄疸证",
+          "expected_formula": "小建中汤",
+          "key_symptoms": [
+            "黄疸病",
+            "小便色不变",
+            "欲自利",
+            "腹满而喘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "黄疸病，小便色不变，欲自利，腹满而喘"
+        }
+      },
+      {
+        "case_id": "TCM-014",
+        "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'e4bb66df-6a1e-4733-9a94-3695d7500dd3'}}",
+        "gold": {
+          "case_id": "TCM-014",
+          "vignette": "患者，少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛重证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "少阴病",
+            "二三日不已",
+            "至四五日",
+            "腹痛",
+            "小便不利",
+            "四肢沉重疼痛"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，二三日不已，至四五日，腹痛，小便不利，四肢沉重疼痛"
+        }
+      },
+      {
+        "case_id": "TCM-042",
+        "vignette": "腹满大实痛，便秘，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9d4d9ed1-1355-4207-b2a6-2c43b56cae4b'}}",
+        "gold": {
+          "case_id": "TCM-042",
+          "vignette": "腹满大实痛，便秘，患者来诊求治。",
+          "expected_syndrome": "太阴兼实证",
+          "expected_formula": "桂枝加大黄汤",
+          "key_symptoms": [
+            "腹满大实痛",
+            "便秘"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "腹满大实痛，便秘"
+        }
+      },
+      {
+        "case_id": "TCM-100",
+        "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8644d2c8-9e92-420e-b4db-316d2d7f9266'}}",
+        "gold": {
+          "case_id": "TCM-100",
+          "vignette": "一患者来诊，主诉：气分，心下坚，大如盘，边如旋杯。",
+          "expected_syndrome": "气分水饮证",
+          "expected_formula": "桂枝去芍药加麻黄细辛附子汤",
+          "key_symptoms": [
+            "气分",
+            "心下坚",
+            "大如盘",
+            "边如旋杯"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "气分，心下坚，大如盘，边如旋杯"
+        }
+      },
+      {
+        "case_id": "TCM-057",
+        "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '5b3a4e79-b97e-44e1-bfff-9f28c7803f1e'}}",
+        "gold": {
+          "case_id": "TCM-057",
+          "vignette": "患者近日出现胸痹，气喘息咳唾，胸背痛，短气。来诊时神清，精神可。",
+          "expected_syndrome": "胸痹证",
+          "expected_formula": "瓜蒌薤白白酒汤",
+          "key_symptoms": [
+            "胸痹",
+            "喘息咳唾",
+            "胸背痛",
+            "短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "胸痹，喘息咳唾，胸背痛，短气"
+        }
+      },
+      {
+        "case_id": "TCM-160",
+        "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd23f107f-ad31-4d21-8bfe-283c7633fad4'}}",
+        "gold": {
+          "case_id": "TCM-160",
+          "vignette": "患者手足厥寒，脉细欲绝，病已数日，特来求诊。",
+          "expected_syndrome": "厥阴血虚寒凝证",
+          "expected_formula": "当归四逆汤",
+          "key_symptoms": [
+            "手足厥寒",
+            "脉细欲绝"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "手足厥寒，脉细欲绝"
+        }
+      },
+      {
+        "case_id": "TCM-050",
+        "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '4a7ae04a-c463-4d79-add5-edf618240b86'}}",
+        "gold": {
+          "case_id": "TCM-050",
+          "vignette": "患者自述干呕吐涎沫，头痛吴茱萸汤主之，欲服中药调理。",
+          "expected_syndrome": "厥阴头痛证",
+          "expected_formula": "吴茱萸汤",
+          "key_symptoms": [
+            "干呕吐涎沫",
+            "头痛吴茱萸汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "干呕吐涎沫，头痛吴茱萸汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-030",
+        "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd0e0185e-3ec1-492f-94da-ebed7092e853'}}",
+        "gold": {
+          "case_id": "TCM-030",
+          "vignette": "患者来诊，潮热，大便硬，腹满，能食，放屁，伴精神不振。",
+          "expected_syndrome": "阳明腑实轻证",
+          "expected_formula": "小承气汤",
+          "key_symptoms": [
+            "潮热",
+            "大便硬",
+            "腹满",
+            "能食",
+            "放屁"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "easy",
+          "raw_symptoms": "潮热，大便硬，腹满，能食，放屁"
+        }
+      },
+      {
+        "case_id": "TCM-134",
+        "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '67cb65cb-8e7a-4840-bd62-53a24e3a4e9d'}}",
+        "gold": {
+          "case_id": "TCM-134",
+          "vignette": "患者，发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳虚水泛证",
+          "expected_formula": "真武汤",
+          "key_symptoms": [
+            "发汗后",
+            "汗出不解",
+            "仍发热",
+            "心下悸",
+            "头眩",
+            "身瞤动"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "发汗后，汗出不解，仍发热，心下悸，头眩，身瞤动"
+        }
+      },
+      {
+        "case_id": "TCM-137",
+        "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '7b11bbea-6a0d-4507-a950-7b007b3fb1e4'}}",
+        "gold": {
+          "case_id": "TCM-137",
+          "vignette": "一患者来诊，主诉：腹泻，肠鸣，心下痞硬，干呕。",
+          "expected_syndrome": "寒热错杂痞证",
+          "expected_formula": "半夏泻心汤",
+          "key_symptoms": [
+            "下利",
+            "肠鸣",
+            "心下痞硬",
+            "干呕"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "下利，肠鸣，心下痞硬，干呕"
+        }
+      },
+      {
+        "case_id": "TCM-125",
+        "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '929d16b1-7b17-4a56-ad1a-cd0d5dbd2b29'}}",
+        "gold": {
+          "case_id": "TCM-125",
+          "vignette": "近日新感，伤寒服汤药，腹泻不止，心下痞硬，服泻心汤已，复以他药下之，利不止，自服西药不效，来诊。",
+          "expected_syndrome": "下焦滑脱证",
+          "expected_formula": "赤石脂禹余粮汤",
+          "key_symptoms": [
+            "伤寒服汤药",
+            "下利不止",
+            "心下痞硬",
+            "服泻心汤已",
+            "复以他药下之",
+            "利不止"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒服汤药，下利不止，心下痞硬，服泻心汤已，复以他药下之，利不止"
+        }
+      },
+      {
+        "case_id": "TCM-087",
+        "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'fb27f59b-2e09-4386-bde0-d388bb7d145b'}}",
+        "gold": {
+          "case_id": "TCM-087",
+          "vignette": "患者肠痈，少腹肿痞，按之即痛如淋，小便自调，病已数日，特来求诊。",
+          "expected_syndrome": "肠痈初起证",
+          "expected_formula": "大黄牡丹汤",
+          "key_symptoms": [
+            "肠痈",
+            "少腹肿痞",
+            "按之即痛如淋",
+            "小便自调"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "肠痈，少腹肿痞，按之即痛如淋，小便自调"
+        }
+      },
+      {
+        "case_id": "TCM-118",
+        "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c8ff0ec5-55bd-4326-a41d-e6e6d2b33603'}}",
+        "gold": {
+          "case_id": "TCM-118",
+          "vignette": "一患者来诊，主诉：少阴病，咽中痛，半夏散及汤主之。",
+          "expected_syndrome": "少阴咽痛寒证",
+          "expected_formula": "半夏散及汤",
+          "key_symptoms": [
+            "少阴病",
+            "咽中痛",
+            "半夏散及汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "少阴病，咽中痛，半夏散及汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-070",
+        "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '2c2624a1-ab00-4d10-bc4a-a11b033639bc'}}",
+        "gold": {
+          "case_id": "TCM-070",
+          "vignette": "就诊患者自述下血，先血后便，血色鲜红。",
+          "expected_syndrome": "近血证",
+          "expected_formula": "赤小豆当归散",
+          "key_symptoms": [
+            "下血",
+            "先血后便",
+            "血色鲜红"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "下血，先血后便，血色鲜红"
+        }
+      },
+      {
+        "case_id": "TCM-129",
+        "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '461a9be9-85c8-4b6a-b7c0-4734d5374345'}}",
+        "gold": {
+          "case_id": "TCM-129",
+          "vignette": "患者近日出现发热，恶风，汗出，脉浮缓，鼻塞。来诊时神清，精神可。",
+          "expected_syndrome": "太阳中风证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "发热",
+            "恶风",
+            "汗出",
+            "脉浮缓",
+            "鼻塞"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发热，恶风，汗出，脉浮缓，鼻塞"
+        }
+      },
+      {
+        "case_id": "TCM-018",
+        "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '83a0fc92-8f77-42fb-adb4-779a46bead92'}}",
+        "gold": {
+          "case_id": "TCM-018",
+          "vignette": "心下痞硬，噫气不除，反胃呕吐，患者来诊求治。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞硬",
+            "噫气不除",
+            "反胃呕吐"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞硬，噫气不除，反胃呕吐"
+        }
+      },
+      {
+        "case_id": "TCM-136",
+        "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0565104a-bf89-4025-96ca-c732b5950fdf'}}",
+        "gold": {
+          "case_id": "TCM-136",
+          "vignette": "患者来诊，心下痞满，噫气不除，反胃，伴精神不振。",
+          "expected_syndrome": "胃虚痰阻证",
+          "expected_formula": "旋覆代赭汤",
+          "key_symptoms": [
+            "心下痞满",
+            "噫气不除",
+            "反胃"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "心下痞满，噫气不除，反胃"
+        }
+      },
+      {
+        "case_id": "TCM-101",
+        "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '96db34ba-4ce6-4de6-89c8-2fed2d047676'}}",
+        "gold": {
+          "case_id": "TCM-101",
+          "vignette": "就诊患者自述心下坚，大如盘，边如旋盘，水饮所作。",
+          "expected_syndrome": "水饮停聚证",
+          "expected_formula": "枳术汤",
+          "key_symptoms": [
+            "心下坚",
+            "大如盘",
+            "边如旋盘",
+            "水饮所作"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "心下坚，大如盘，边如旋盘，水饮所作"
+        }
+      },
+      {
+        "case_id": "TCM-082",
+        "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '8a5f1a89-8b08-4439-be07-3ce095cdf2d9'}}",
+        "gold": {
+          "case_id": "TCM-082",
+          "vignette": "就诊患者自述腹满，口干舌燥，肠间有水气。",
+          "expected_syndrome": "水饮停肠证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口干舌燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口干舌燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-131",
+        "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd7cebf12-5b7b-465b-97a3-ea0b338440e7'}}",
+        "gold": {
+          "case_id": "TCM-131",
+          "vignette": "患者自述发汗后，心下悸，喜按，欲服中药调理。",
+          "expected_syndrome": "心阳虚证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗后",
+            "心下悸",
+            "喜按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗后，心下悸，喜按"
+        }
+      },
+      {
+        "case_id": "TCM-047",
+        "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '9f76ccee-9243-4d7e-b879-58ae561b4ee2'}}",
+        "gold": {
+          "case_id": "TCM-047",
+          "vignette": "患者，少阴病，始得之，反发热，脉沉。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阴兼表证",
+          "expected_formula": "麻黄附子细辛汤",
+          "key_symptoms": [
+            "少阴病",
+            "始得之",
+            "反发热",
+            "脉沉"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阴病",
+          "difficulty": "medium",
+          "raw_symptoms": "少阴病，始得之，反发热，脉沉"
+        }
+      },
+      {
+        "case_id": "TCM-039",
+        "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'f7b99852-3338-4373-9767-992c887775aa'}}",
+        "gold": {
+          "case_id": "TCM-039",
+          "vignette": "患者，伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "少阳烦惊证",
+          "expected_formula": "柴胡加龙骨牡蛎汤",
+          "key_symptoms": [
+            "伤寒八九日",
+            "下之",
+            "胸满烦惊",
+            "小便不利",
+            "谵语",
+            "一身尽重",
+            "不可转侧"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒八九日，下之，胸满烦惊，小便不利，谵语，一身尽重，不可转侧"
+        }
+      },
+      {
+        "case_id": "TCM-035",
+        "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '02eddce0-b66c-40e3-8940-c6b3766c09c8'}}",
+        "gold": {
+          "case_id": "TCM-035",
+          "vignette": "患者发热微恶寒明显，肢节烦痛，微呕，心下支结，病已数日，特来求诊。",
+          "expected_syndrome": "太阳少阳并病",
+          "expected_formula": "柴胡桂枝汤",
+          "key_symptoms": [
+            "发热微恶寒",
+            "肢节烦痛",
+            "微呕",
+            "心下支结"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳/太阳",
+          "difficulty": "medium",
+          "raw_symptoms": "发热微恶寒，肢节烦痛，微呕，心下支结"
+        }
+      },
+      {
+        "case_id": "TCM-059",
+        "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'ef81cc9e-621c-48f5-a00b-969a81e7cf4e'}}",
+        "gold": {
+          "case_id": "TCM-059",
+          "vignette": "患者胸胁胀满，气塞短气，为求中医诊治而来。",
+          "expected_syndrome": "胸痹气滞证",
+          "expected_formula": "橘枳姜汤",
+          "key_symptoms": [
+            "胸胁胀满",
+            "气塞短气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "胸胁胀满，气塞短气"
+        }
+      },
+      {
+        "case_id": "TCM-053",
+        "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '67654910-a652-4248-bd79-68e3895ee913'}}",
+        "gold": {
+          "case_id": "TCM-053",
+          "vignette": "患者四肢厥冷，心下悸，小便不利，病已数日，特来求诊。",
+          "expected_syndrome": "阳虚水停证",
+          "expected_formula": "茯苓甘草汤",
+          "key_symptoms": [
+            "四肢厥冷",
+            "心下悸",
+            "小便不利"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "四肢厥冷，心下悸，小便不利"
+        }
+      },
+      {
+        "case_id": "TCM-111",
+        "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '6cd0a2da-0df3-4951-b246-35f422b3694d'}}",
+        "gold": {
+          "case_id": "TCM-111",
+          "vignette": "一患者来诊，主诉：伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安。",
+          "expected_syndrome": "心阳虚惊狂证",
+          "expected_formula": "桂枝去芍药加蜀漆牡蛎龙骨救逆汤",
+          "key_symptoms": [
+            "伤寒脉浮",
+            "医以火迫劫之",
+            "亡阳",
+            "必惊狂",
+            "卧起不安"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "伤寒脉浮，医以火迫劫之，亡阳，必惊狂，卧起不安"
+        }
+      },
+      {
+        "case_id": "TCM-091",
+        "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'c881ffe0-da02-4878-9c3a-ae06ffa195a1'}}",
+        "gold": {
+          "case_id": "TCM-091",
+          "vignette": "就诊患者自述转筋之为病，其人臂脚直，脉上下行，微弦。",
+          "expected_syndrome": "转筋证",
+          "expected_formula": "鸡屎白散",
+          "key_symptoms": [
+            "转筋之为病",
+            "其人臂脚直",
+            "脉上下行",
+            "微弦"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "厥阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "转筋之为病，其人臂脚直，脉上下行，微弦"
+        }
+      },
+      {
+        "case_id": "TCM-168",
+        "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '25d61ac3-346f-4a5e-a830-70fd852927a6'}}",
+        "gold": {
+          "case_id": "TCM-168",
+          "vignette": "近日新感，腹满，口舌干燥，肠间有水气，自服西药不效，来诊。",
+          "expected_syndrome": "肠间水气证",
+          "expected_formula": "己椒苈黄丸",
+          "key_symptoms": [
+            "腹满",
+            "口舌干燥",
+            "肠间有水气"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阴病",
+          "difficulty": "hard",
+          "raw_symptoms": "腹满，口舌干燥，肠间有水气"
+        }
+      },
+      {
+        "case_id": "TCM-102",
+        "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': 'd48789fe-b3ec-40ad-a477-f5e78a57f5b6'}}",
+        "gold": {
+          "case_id": "TCM-102",
+          "vignette": "患者自述惊悸吐血，胸满，目睛晕黄，欲服中药调理。",
+          "expected_syndrome": "血证",
+          "expected_formula": "泻心汤",
+          "key_symptoms": [
+            "惊悸吐血",
+            "胸满",
+            "目睛晕黄"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "惊悸吐血，胸满，目睛晕黄"
+        }
+      },
+      {
+        "case_id": "TCM-185",
+        "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '23243174-f30e-41d6-83c7-fb8696d5e69e'}}",
+        "gold": {
+          "case_id": "TCM-185",
+          "vignette": "患者呕而发热，小柴胡汤主之，病已数日，特来求诊。",
+          "expected_syndrome": "少阳呕吐证",
+          "expected_formula": "小柴胡汤",
+          "key_symptoms": [
+            "呕而发热",
+            "小柴胡汤主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "少阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "呕而发热，小柴胡汤主之"
+        }
+      },
+      {
+        "case_id": "TCM-064",
+        "vignette": "患者支饮不得息，为求中医诊治而来。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '0670c1b4-aaf1-4fe4-94e4-c4ef495bf827'}}",
+        "gold": {
+          "case_id": "TCM-064",
+          "vignette": "患者支饮不得息，为求中医诊治而来。",
+          "expected_syndrome": "支饮证",
+          "expected_formula": "葶苈大枣泻肺汤",
+          "key_symptoms": [
+            "支饮不得息"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "hard",
+          "raw_symptoms": "支饮不得息"
+        }
+      },
+      {
+        "case_id": "TCM-192",
+        "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '88ff5788-c4ce-454a-9c06-19b1b01fc478'}}",
+        "gold": {
+          "case_id": "TCM-192",
+          "vignette": "患者，服桂枝汤，大汗出后，大烦渴不解，脉洪大。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "阳明热盛津伤证",
+          "expected_formula": "白虎加人参汤",
+          "key_symptoms": [
+            "服桂枝汤",
+            "大汗出后",
+            "大烦渴不解",
+            "脉洪大"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "medium",
+          "raw_symptoms": "服桂枝汤，大汗出后，大烦渴不解，脉洪大"
+        }
+      },
+      {
+        "case_id": "TCM-090",
+        "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '84d3abc9-6b33-4c13-a351-2b98280bd802'}}",
+        "gold": {
+          "case_id": "TCM-090",
+          "vignette": "患者，浸淫疮，黄连粉主之。前来就诊，要求中医药治疗。",
+          "expected_syndrome": "浸淫疮证",
+          "expected_formula": "黄连粉",
+          "key_symptoms": [
+            "浸淫疮",
+            "黄连粉主之"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "阳明病",
+          "difficulty": "hard",
+          "raw_symptoms": "浸淫疮，黄连粉主之"
+        }
+      },
+      {
+        "case_id": "TCM-110",
+        "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '576b85de-3a04-476f-9b87-2f39f5d7b959'}}",
+        "gold": {
+          "case_id": "TCM-110",
+          "vignette": "就诊患者自述火逆下之，因烧针烦躁不安者。",
+          "expected_syndrome": "心阳虚烦躁证",
+          "expected_formula": "桂枝甘草龙骨牡蛎汤",
+          "key_symptoms": [
+            "火逆下之",
+            "因烧针烦躁者"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "火逆下之，因烧针烦躁者"
+        }
+      },
+      {
+        "case_id": "TCM-174",
+        "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '1337c425-2c4f-48f8-a0cc-6e6fc2fcdb2b'}}",
+        "gold": {
+          "case_id": "TCM-174",
+          "vignette": "患者自述趺蹶，但能前不能却，欲服中药调理。",
+          "expected_syndrome": "趺蹶证",
+          "expected_formula": "桂枝汤",
+          "key_symptoms": [
+            "趺蹶",
+            "但能前不能却"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "medium",
+          "raw_symptoms": "趺蹶，但能前不能却"
+        }
+      },
+      {
+        "case_id": "TCM-008",
+        "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+        "output": "[ERROR] Error code: 402 - {'error': {'message': 'endpoint is inactive: FREE_QUOTA_EXHAUSTED', 'code': '401008', 'type': 'gateway_error', 'request_id': '239d53a2-113f-4c65-a631-d48571068753'}}",
+        "gold": {
+          "case_id": "TCM-008",
+          "vignette": "患者自述发汗过多，其人叉手自冒心，心下悸，欲得按，欲服中药调理。",
+          "expected_syndrome": "心阳虚心悸证",
+          "expected_formula": "桂枝甘草汤",
+          "key_symptoms": [
+            "发汗过多",
+            "其人叉手自冒心",
+            "心下悸",
+            "欲得按"
+          ],
+          "source": "伤寒论/金匮要略金标准",
+          "channel": "太阳病",
+          "difficulty": "easy",
+          "raw_symptoms": "发汗过多，其人叉手自冒心，心下悸，欲得按"
+        }
+      }
+    ],
+    "enhanced_scores": [
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-010"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-172"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-130"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-009"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-095"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-153"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-076"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-015"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-069"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-084"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-186"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-109"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-117"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-184"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-177"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-014"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-042"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-100"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-057"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-160"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-050"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-030"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-134"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-137"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-125"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-087"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-118"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-070"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-129"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-018"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-136"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-101"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-082"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-131"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-047"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-039"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-035"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-059"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-053"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-111"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-091"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-168"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-102"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-185"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-064"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-192"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-090"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-110"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-174"
+      },
+      {
+        "d1": 0.0,
+        "d2": 0.0,
+        "d3": 0.3,
+        "d4": 0.0,
+        "d5": 0.0,
+        "d6": 0.0,
+        "cot_faithfulness": 0.3,
+        "cot_completeness": 0.3,
+        "case_id": "TCM-008"
+      }
+    ],
+    "summary": {
+      "n_cases": 50,
+      "d1_mean": 0.0,
+      "d1_std": 0.0,
+      "d2_mean": 0.0,
+      "d2_std": 0.0,
+      "d3_mean": 0.3,
+      "d3_std": 0.0,
+      "d4_mean": 0.0,
+      "d4_std": 0.0,
+      "d5_mean": 0.0,
+      "d5_std": 0.0,
+      "d6_mean": 0.0,
+      "d6_std": 0.0,
+      "cot_faithfulness_mean": 0.3,
+      "cot_faithfulness_std": 0.0,
+      "cot_completeness_mean": 0.3,
+      "cot_completeness_std": 0.0,
+      "overall_score": 0.05,
+      "overall_std": 0.0,
+      "tcm_specific_score": 0.0,
+      "cot_composite": 0.3
+    }
+  }
+}
