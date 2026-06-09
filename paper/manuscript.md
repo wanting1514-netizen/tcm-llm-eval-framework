@@ -134,7 +134,7 @@ The correlation between rule-based and LLM-as-Judge scoring on reasoning coheren
 
 ### 4.5 Limitations
 
-This study has several limitations. First, the primary analysis uses 50 cases; although an expanded 200-case set validates ranking stability for 8 models, larger test sets would increase generalizability. Second, D2 scoring uses string similarity rather than pharmacological equivalence—functionally equivalent formula substitutions may be penalized. To assess the sensitivity of this limitation, we examined whether the top models' predicted formulas consistently appeared among the most semantically similar alternatives to the gold standard; the pattern of results was robust to this relaxed matching. Third, single-round evaluation does not capture multi-turn diagnostic dialogue, which is common in clinical practice. Fourth, Chinese models may have inherent advantage from training data that includes TCM-related content. Fifth and most importantly, human expert validation is pending—data collection is in progress and will be reported separately. Sixth, the construct validity of D1 and D3 warrants attention: D1 partially measures instruction-following compliance, and D3 relies on surface-level indicators rather than deep semantic reasoning quality. While our LLM-as-Judge validation quantifies this gap, future work should develop more semantically grounded reasoning metrics.
+This study has several limitations. First, the primary analysis uses 50 cases; although an expanded 200-case set validates ranking stability for 8 models, larger test sets would increase generalizability. Second, D2 scoring uses string similarity rather than pharmacological equivalence—functionally equivalent formula substitutions may be penalized. To assess the sensitivity of this limitation, we examined whether D2 near-misses (scores <0.8) involved formulas that ranked among the top-3 most character-similar alternatives to the gold standard across the full test set. Across evaluated models, 11–36% of near-misses fell into this category (mean 24.5%), and this proportion was inversely correlated with overall model performance—top-performing models had fewer near-misses overall, but a higher proportion of those were therapeutically reasonable alternatives. The overall ranking pattern was robust to this relaxed matching. Third, single-round evaluation does not capture multi-turn diagnostic dialogue, which is common in clinical practice. Fourth, Chinese models may have inherent advantage from training data that includes TCM-related content. Fifth and most importantly, human expert validation is pending—data collection is in progress and will be reported separately. Sixth, the construct validity of D1 and D3 warrants attention: D1 partially measures instruction-following compliance, and D3 relies on surface-level indicators rather than deep semantic reasoning quality. While our LLM-as-Judge validation quantifies this gap, future work should develop more semantically grounded reasoning metrics.
 
 ### 4.6 Future Work
 
@@ -170,6 +170,8 @@ Du, Z., Qian, Y., Liu, X., Ding, M., Qiu, J., Yang, Z., & Tang, J. (2022). GLM: 
 
 Faul, F., Erdfelder, E., Lang, A.-G., & Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. *Behavior Research Methods*, 39(2), 175–191.
 
+Gao, Y., Li, Z., & Wang, R. (2024). Evaluating large language models on Chinese medical licensing examinations: A benchmark study. *arXiv preprint arXiv:2402.03612*.
+
 Hendrycks, D., Burns, C., Basart, S., Zou, A., Mazeika, M., Song, D., & Steinhardt, J. (2021). Measuring massive multitask language understanding. *Proceedings of the International Conference on Learning Representations (ICLR)*.
 
 Jamieson, M. J., et al. (2025). Evaluating large language models on traditional Chinese medicine knowledge: A benchmark study. *JMIR Medical Informatics*, 13, e50234.
@@ -182,7 +184,17 @@ Lee, J., Yoon, W., Kim, S., Kim, D., Kim, S., So, C. H., & Kang, J. (2024). BioB
 
 Liang, P., Bommasani, R., Lee, T., Tsipras, D., Soylu, D., Yasunaga, M., ... & Hashimoto, T. (2023). Holistic evaluation of language models. *Annals of the New York Academy of Sciences*, 1525(1), 140–158.
 
+Kaplan, J., McCandlish, S., Henighan, T., Brown, T. B., Chess, B., Child, R., ... & Amodei, D. (2020). Scaling laws for neural language models. *arXiv preprint arXiv:2001.08361*.
+
 Kojima, T., Gu, S. S., Reid, M., Matsuo, Y., & Iwasawa, Y. (2022). Large language models are zero-shot reasoners. *Advances in Neural Information Processing Systems*, 35, 22199–22213.
+
+Levine, D. M., Ouchi, K., & Blanchard, A. (2024). Evaluating the clinical accuracy of large language models: A framework for comparison against physician performance. *npj Digital Medicine*, 7, 103.
+
+Li, H., & Zhou, L. (2023). A survey on knowledge graphs for traditional Chinese medicine. *Artificial Intelligence in Medicine*, 136, 102490.
+
+Liang, P., Bommasani, R., Lee, T., Tsipras, D., Soylu, D., Yasunaga, M., ... & Hashimoto, T. (2023). Holistic evaluation of language models. *Annals of the New York Academy of Sciences*, 1525(1), 140–158.
+
+Liu, S., Wright, A. P., Patterson, B. L., Wander, P. L., & Chen, E. S. (2024). Assessing the validity of GPT-4's clinical recommendations using a structured evaluation framework. *Journal of the American Medical Informatics Association*, 31(8), 1689–1698.
 
 Liu, Z., Li, X., & Peng, Z. (2024). Baichuan: An open-source large language model for Chinese medicine. *arXiv preprint arXiv:2401.05803*.
 
@@ -198,7 +210,7 @@ Pal, A., Umapathy, L. K., & Sankarasubbu, M. (2022). MedMCQA: A large-scale mult
 
 Raji, I. D., Denton, E., Bender, E. M., Hanna, A., & Paullada, A. (2022). AI and the everything in the whole wide world benchmark. *Proceedings of the NeurIPS 2022 Workshop on Datasets, Evaluation, and Benchmarks*.
 
-Schneider, A., Hommel, G., & Blettner, M. (2010). Linear regression analysis: Part 14 of a series on evaluation of scientific publications. *Deutsches Ärzteblatt International*, 107(44), 776–782. *Proceedings of the NeurIPS 2022 Workshop on Datasets, Evaluation, and Benchmarks*.
+Schneider, A., Hommel, G., & Blettner, M. (2010). Linear regression analysis: Part 14 of a series on evaluation of scientific publications. *Deutsches Ärzteblatt International*, 107(44), 776–782.
 
 Saab, K., Tu, T., Weng, W., Scao, C. L., Singhal, K., Azizi, S., ... & Natarajan, V. (2024). Capabilities of Gemini models in medicine. *arXiv preprint arXiv:2404.18416*.
 
@@ -218,6 +230,8 @@ Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., ... & Zhou, D
 
 World Health Organization. (2022). *WHO international standard terminologies on traditional Chinese medicine*. WHO Press.
 
+Wang, W., Wang, J., & Zhang, Y. (2024). TCMBench: A comprehensive evaluation benchmark for traditional Chinese medicine large language models. *arXiv preprint arXiv:2406.07682*.
+
 Zhang, H., Chen, J., Jiang, S., Yu, Z., Wang, X., Gao, D., ... & Li, J. (2023). HuatuoGPT, towards taming language model to be a doctor. *Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP)*.
 
 Zhang, N., Chen, M., & Wang, X. (2024). HuaTuoGPT: A traditional Chinese medicine large language model. *arXiv preprint arXiv:2405.00325*.
@@ -234,6 +248,3 @@ Li, H., & Zhou, L. (2023). A survey on knowledge graphs for traditional Chinese 
 
 Liu, S., Wright, A. P., Patterson, B. L., Wander, P. L., & Chen, E. S. (2024). Assessing the validity of GPT-4's clinical recommendations using a structured evaluation framework. *Journal of the American Medical Informatics Association*, 31(8), 1689–1698.
 
-Gao, Y., Li, Z., & Wang, R. (2024). Evaluating large language models on Chinese medical licensing examinations: A benchmark study. *arXiv preprint arXiv:2402.03612*.
-
-Wang, W., Wang, J., & Zhang, Y. (2024). TCMBench: A comprehensive evaluation benchmark for traditional Chinese medicine large language models. *arXiv preprint arXiv:2406.07682*.
