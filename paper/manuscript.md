@@ -1,7 +1,7 @@
 ---
 title: "A Structured Evaluation Framework for Large Language Models in Traditional Chinese Medicine Syndrome Differentiation: A Comparative Study of 13 Models"
 author:
-  - 姓名待补充
+  - 作者姓名待补充
 date: "2026-06-09"
 abstract: |
   **Background:** Large language models (LLMs) achieve high performance on medical knowledge benchmarks, yet their capability in Traditional Chinese Medicine (TCM) syndrome differentiation—a complex, structured clinical reasoning process—remains systematically unexamined.
@@ -143,6 +143,20 @@ Human expert evaluation is the most critical next step to establish clinical ref
 ## 5. Conclusion
 
 We present the first systematic, multi-dimensional evaluation framework for LLM-based TCM syndrome differentiation. Across 13 models evaluated on 50 standardized clinical cases, Chinese general-purpose frontier models achieved the highest performance (composite scores up to 0.968), while TCM-specialized models surprisingly underperformed. Formula accuracy emerged as the most discriminative and universally challenging dimension. Structured prompt guidance proved essential, and LLM-as-Judge validation revealed a methodological divergence in reasoning quality assessment. Our framework provides a foundation for rigorous, reproducible evaluation of AI systems in TCM clinical reasoning.
+
+---
+
+## Declarations
+
+**Data Availability:** The evaluation framework source code, test sets, and analysis scripts are publicly available at https://github.com/wanting1514-netizen/tcm-llm-eval-framework. Raw LLM output data from the 50-case evaluation are included in the repository. The expanded 200-case test set and human expert evaluation materials are available upon reasonable request.
+
+**Conflict of Interest:** The authors declare that they have no competing interests.
+
+**Funding:** This work was supported by [基金信息待补充].
+
+**Author Contributions (CRediT):** [待补充各作者的贡献角色]
+
+**AI Usage Statement:** This manuscript was prepared with the assistance of Claude (Anthropic) for code implementation, statistical analysis, and writing support. The authors take full responsibility for the content and conclusions of this work.
 
 ---
 
